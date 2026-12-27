@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Copies the recipe and ingredient photos from Wikimedia Commons into img/, with author and licence.
-GitHub runs this by itself on every push (see .github/workflows/deploy.yml). Only missing photos are fetched."""
+GitHub runs this by itself when recipes change (see .github/workflows/photos.yml). Only missing photos are fetched."""
 import json,os,re,sys,time,html,urllib.request,urllib.parse,urllib.error
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); IMG=os.path.join(R,'img')
 API=os.environ.get('COMMONS_API','https://commons.wikimedia.org/w/api.php')

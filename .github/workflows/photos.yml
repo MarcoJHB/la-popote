@@ -1,0 +1,33 @@
+# GitHub Pages publishes the main branch by itself. This only copies photos for new recipes into img/.
+name: Photos
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'tools/fetch_photos.py', '.github/workflows/photos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: photos
+  cancel-in-progress: false
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Copy missing photos from Wikimedia Commons
+        run: python3 tools/fetch_photos.py
+      - name: Save new photos and republish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          if git diff --cached --quiet; then echo "No new photos"; exit 0; fi
+          git commit -m "Add photos from Wikimedia Commons"
+          git pull --rebase
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
