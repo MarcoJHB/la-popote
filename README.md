@@ -7,7 +7,7 @@ My home cooking site: 32 beginner recipes with ingredients you can find in La Ro
 1. Create an empty **public** repo and push these files to the `main` branch.
 2. In the repo go to **Settings, Pages**, set **Source** to **Deploy from a branch** and pick `main` and `/ (root)`.
 3. Wait a minute or two. Photos for new recipes are copied into `img/` by the "Photos" action.
-4. The site is at `https://marcojhb.github.io/la-popote/`. On your phone, use "Add to Home Screen" and it opens like an app, even offline.
+4. The site is at `https://marcojhb.github.io/la-popote/`. It installs as an app (Install button on the home page or in Settings) and works offline.
 
 ## Run it on your own computer
 

@@ -26,7 +26,7 @@ function remote(p, w) {
   const b = 'https://upload.wikimedia.org/wikipedia/commons/';
   return p.w && p.w <= w ? `${b}${p.h}/${enc(p.f)}` : `${b}thumb/${p.h}/${enc(p.f)}/${w}px-${enc(p.f)}`;
 }
-const sources = (p, w) => p ? [...(LOCAL[p.k] ? [`img/${p.k}-${w}.jpg`] : []), remote(p, w)] : [];
+const sources = (p, w) => p ? [...(LOCAL[p.k] ? [`img/${p.k}-${w}.jpg`, ...(w > 500 ? [`img/${p.k}-500.jpg`] : [])] : []), remote(p, w)] : [];
 const rSources = (r, w) => [Db.urls.get(r.id), r.photo, ...sources(r.img, w)].filter(Boolean);
 function pic(src, alt, cls = '', lazy = true) {
   if (!src.length) return `<div class="ph none ${cls}" role="img" aria-label="${esc(alt || 'No photo yet')}"></div>`;
@@ -63,7 +63,7 @@ function home() {
   view.innerHTML = `<section class="hero"><div class="wrap"><h1>What are we cooking?</h1><div class="search"><label>${ic('search')}<span class="vh">Search recipes or ingredients</span><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Recipe or ingredient, EN or FR" value="${esc(F.q)}"></label><button class="fbtn" data-act="filters" aria-label="All filters">${ic('sliders-horizontal')}<em id="fn" hidden></em></button></div></div></section>
   <div class="wrap"><div class="row courses" role="group" aria-label="Type of dish">${[['', 'All'], ...Object.entries(C.COURSES)].map(([k, l]) => { const r = k ? get(FACE[k]) : get('poulet-roti'); return `<button class="course" data-act="course" data-v="${k}">${pic(sources(r.img, 250), '')}${l}</button>`; }).join('')}</div>
   <div class="row chips" role="group" aria-label="Protein"><button class="chip" data-act="veg">${ic('leaf', 's')}Veggie</button>${Object.entries(C.PROTEINS).filter(([k]) => k !== 'none').map(([k, l]) => `<button class="chip" data-act="protein" data-v="${k}">${l}</button>`).join('')}</div><div id="res"></div></div>`;
-  results();
+  results(); banner();
 }
 function results() {
   const n = nFilters(), any = n || F.q || F.course, list = filtered();
@@ -250,8 +250,10 @@ function people(n) { S().people = Math.min(20, Math.max(0, n)); keep(); const r 
 function settings() {
   const all = [...BASE.filter(r => r.img).map(r => [r.name, r.img]), ...Object.entries(ING).filter(([, d]) => d.img).map(([, d]) => [C.short(d.en), d.img])];
   openSheet(`${head('Settings')}<h3 style="margin:0 0 8px">How many of you usually eat?</h3>${peopleB()}<p class="note" style="margin:8px 0 18px">Recipes open for this many people. Cakes, tarts, dips and other whole batches keep their own size. You can still change it on each recipe.</p><div class="acts" style="margin-top:0">${awakeB()}</div>
+  <h3 style="margin:24px 0 8px">App</h3><div id="appbox"></div>
   <h3 style="margin:24px 0 6px">Backup</h3><p class="note">Favourites, ratings, your food diary, your photos and your own recipes are saved on this device only. To move them to another phone or laptop, download a backup here and open it there.</p><div class="acts"><button class="btn" data-act="backup">${ic('download')}Download backup</button><label class="btn">${ic('upload')}Restore a backup<input class="vh" type="file" accept="application/json,.json" id="restore"></label></div><p class="note" style="margin-top:8px">Restoring replaces what's on this device.</p>
   <h3 style="margin:24px 0 6px">Credits</h3><p class="note">Nutrition: Anses, Ciqual table 2025. Icons: Lucide. Photos: Wikimedia Commons. Each link opens the photo's author and licence. Photos are resized, nothing else.</p><details><summary>All photo credits</summary><ul class="links">${all.map(([n, p]) => `<li><a href="${commons(p)}" target="_blank" rel="noopener">${esc(n)}</a>${LOCAL[p.k]?.a ? `<br><span class="note">${esc(LOCAL[p.k].a)}, ${esc(LOCAL[p.k].l)}</span>` : ''}</li>`).join('')}</ul></details>`);
+  appBox(); countPhotos();
 }
 function download(blob, name) { const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 6e4); }
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -270,6 +272,11 @@ const flip = (k, v) => { F[k] = F[k] === v ? (typeof v === 'number' ? 0 : typeof
 const repaint = (sel, html) => document.querySelectorAll(sel).forEach(x => { x.outerHTML = html; });
 const A = { ...Diary.actions,
   close: closeSheet, filters: filterSheet, settings, clear() { F = blank(); home(); }, clearsheet() { F = { ...blank(), q: F.q }; filterSheet(); results(); },
+  async install() {
+    if (prompt_) { const p = prompt_; prompt_ = null; p.prompt(); await p.userChoice.catch(() => {}); banner(); appBox(); return; }
+    openSheet(`${head('Install La Popote')}<ol class="nums" style="font-size:17px">${isIOS ? '<li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button.</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li>' : '<li>Open this page in <b>Chrome</b> or <b>Edge</b>.</li><li>Open the browser menu.</li><li>Choose <b>Install app</b> or <b>Add to Home screen</b>.</li>'}</ol>${isIOS ? "<p class=\"note\" style=\"margin-top:12px\">On iPhone the installed app keeps its own data. If you've already saved things in Safari, download a backup in Settings first and restore it in the app.</p>" : ''}`);
+  },
+  noinstall() { setNote('popote.noinstall'); banner(); }, offline: () => savePhotos(true),
   course: b => { F.course = b.dataset.v; results(); }, protein: b => { flipIn('protein', b.dataset.v); results(); }, veg() { F.veg = !F.veg; results(); },
   seelocal() { F.local = true; results(); scrollTo(0, 0); }, seequick() { F.time = 20; results(); scrollTo(0, 0); },
   fs(b) { const { k, v } = b.dataset; if (k === 'protein' || k === 'equip') flipIn(k, v); else if (k === 'time' || k === 'stars') flip(k, +v); else if (k === 'course' || k === 'made') flip(k, v); else F[k] = !F[k]; filterSheet(); results(); sheet.querySelector(`[data-k="${k}"][data-v="${v}"]`)?.focus(); },
@@ -302,6 +309,35 @@ document.addEventListener('change', async e => {
   if (t.id === 'restore') { try { const d = JSON.parse(await f.text()); if (d.app !== 'la-popote' || !d.state) throw 0; Db.replace(d.state); await Db.restorePhotos(d.photos); wantAwake = S().awake; index(); badge(); closeSheet(); render(); toast('Backup restored'); } catch { toast("That isn't a La Popote backup file"); } t.value = ''; }
 });
 
+/* ---------- installing as an app, and photos for offline ---------- */
+let prompt_ = null, off = { done: 0, all: 0, busy: false };
+const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const note = k => { try { return localStorage.getItem(k); } catch { return '1'; } }, setNote = k => { try { localStorage.setItem(k, '1'); } catch { /* fine */ } };
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt_ = e; banner(); appBox(); });
+addEventListener('appinstalled', () => { prompt_ = null; banner(); appBox(); toast('Installed. Find it with your other apps'); savePhotos(); });
+function banner() {
+  $('#inst')?.remove(); if (installed() || note('popote.noinstall') || !(prompt_ || isIOS) || route().name !== 'home') return;
+  $('.hero')?.insertAdjacentHTML('afterend', `<div class="wrap" id="inst"><div class="box inst"><img src="icons/icon-192.png" alt="" width="52" height="52"><div><b>Install La Popote</b><p class="note">Opens like an app and works offline.</p></div><button class="btn d" data-act="install">Install</button><button class="ib" data-act="noinstall" aria-label="Not now">${ic('x')}</button></div></div>`);
+}
+const photoList = () => [...new Set([...BASE.map(r => r.img), ...Object.values(ING).map(d => d.img)].filter(p => p && LOCAL[p.k]).flatMap(p => [`img/${p.k}-250.jpg`, `img/${p.k}-500.jpg`]))];
+async function savePhotos(force) {
+  if (off.busy || !('caches' in window) || (!force && (!installed() || navigator.connection?.saveData))) return;
+  off.busy = true; const l = photoList(); off.all = l.length; off.done = 0; let fail = false;
+  try {
+    const c = await caches.open('popote-photos-v1');
+    for (let i = 0; i < l.length && !fail; i += 6) { await Promise.all(l.slice(i, i + 6).map(async u => { if (!(await c.match(u))) { const r = await fetch(u); if (!r.ok) throw Error(u); await c.put(u, r); } off.done++; })).catch(() => { fail = true; }); appBox(); }
+    if (!fail) navigator.storage?.persist?.().catch(() => {});
+  } catch { fail = true; }
+  off.busy = false; appBox(fail);
+}
+function appBox(fail) {
+  const b = $('#appbox'); if (!b) return; const full = off.all && off.done >= off.all;
+  b.innerHTML = (installed() ? '<p class="note">Installed on this device.</p>' : `<div class="acts" style="margin-top:0"><button class="btn d" data-act="install">${ic('download')}Install on this device</button></div>`)
+    + `<p class="note" style="margin:12px 0 8px">${off.busy ? `Saving photos, ${off.done} of ${off.all}…` : full ? 'Everything works offline on this device, photos included.' : fail ? "Couldn't save all the photos. Check your connection and try again." : 'Recipes, diary and list already work offline. Photos do too once you save them, about 8 MB.'}</p>${off.busy || full ? '' : `<button class="btn full" data-act="offline">${ic('download')}Save photos for offline</button>`}`;
+}
+async function countPhotos() { try { const c = await caches.open('popote-photos-v1'), have = new Set((await c.keys()).map(r => r.url)), l = photoList(); if (!off.busy) { off.all = l.length; off.done = l.filter(u => have.has(new URL(u, location.href).href)).length; } appBox(); } catch { /* no cache storage */ } }
+
 /* ---------- router ---------- */
 const route = () => { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch { /* keep as is */ } const m = h.match(/^(r|cook|edit)-(.+)$/); return m ? { name: m[1], id: m[2] } : { name: ['saved', 'list', 'add', 'diary'].includes(h) ? h : 'home' }; };
 const go = h => { location.hash = h; };
@@ -321,7 +357,7 @@ addEventListener('hashchange', () => { const y = homeY; lastRoute = 'in'; cur = 
   try {
     const j = async u => { const r = await fetch(u); if (!r.ok) throw Error(u); return r.json(); };
     [ING, BASE, LOCAL] = await Promise.all([j('data/ingredients.json'), j('data/recipes.json'), j('img/manifest.json').catch(() => ({}))]);
-    Db.load(); wantAwake = S().awake; index(); await Db.loadPhotos(); badge(); render(); cur = route().name;
+    Db.load(); wantAwake = S().awake; index(); await Db.loadPhotos(); badge(); render(); cur = route().name; setTimeout(savePhotos, 4000);
   } catch (e) { console.error(e); view.innerHTML = `<div class="empty"><h2>The recipes didn't load</h2><p>${location.protocol === 'file:' ? 'Open the site through a web server, not by double-clicking the file. The README shows how.' : 'Check your connection, then reload the page.'}</p></div>`; }
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

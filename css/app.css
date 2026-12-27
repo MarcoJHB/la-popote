@@ -195,3 +195,5 @@ button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulati
 details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.top,.tabs,.cta,.bar,.addph,.timers{display:none!important}}
+.inst{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 6px 12px 14px}.inst img{border-radius:13px}.inst b{line-height:1.2}.inst .btn{padding:0 16px}
+@media(max-width:380px){.inst{grid-template-columns:minmax(0,1fr) auto auto}.inst img{display:none}}
