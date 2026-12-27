@@ -1,5 +1,7 @@
 import * as C from './core.js';
 import * as Db from './store.js';
+import { makeDiary } from './diary.js';
+import { KEYS, readValues } from './nutri.js';
 const $ = (s, r = document) => r.querySelector(s), view = $('#view'), sheet = $('#sheet');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ic = (n, c = '') => `<svg class="i ${c}" aria-hidden="true"><use href="icons/sprite.svg#i-${n}"/></svg>`;
@@ -105,7 +107,7 @@ function recipe(id) {
   <ul class="facts"><li>${ic('clock', 's')}${C.mins(C.totalTime(r))} total</li>${r.prep ? `<li>Prep ${C.mins(r.prep)}</li>` : ''}${r.cook ? `<li>Cook ${C.mins(r.cook)}</li>` : ''}${r.rest ? `<li>Rest ${C.mins(r.rest)}</li>` : ''}${r.oven ? `<li class="hot">${ic('thermometer', 's')}Oven ${r.oven.c}°C${r.oven.mode ? ' ' + esc(r.oven.mode) : ''} · ${C.thermostat(r.oven.c)}</li>` : ''}${r.airfryer ? `<li class="hot">${ic('thermometer', 's')}Air fryer ${r.airfryer.c}°C</li>` : ''}<li>${C.COURSE_ONE[r.course]}</li>${r.protein !== 'none' ? `<li>${C.PROTEINS[r.protein]}</li>` : ''}${r.veg ? `<li>${ic('leaf', 's')}Veggie</li>` : ''}${(r.equip || []).map(x => `<li>${C.EQUIP[x]}</li>`).join('')}</ul>
   <div class="track">${starsB(r)}${madeB(r)}</div><div class="cta"><button class="btn p full" data-act="cook" data-id="${esc(r.id)}">${ic('chef-hat')}Start cooking</button></div></div>
   <div class="cols"><section><h2>Ingredients</h2><div class="ctl"><div class="step"><button data-act="less" data-id="${esc(r.id)}" aria-label="Fewer servings">${ic('minus')}</button><b id="sv" aria-live="polite"></b><button data-act="more" data-id="${esc(r.id)}" aria-label="More servings">${ic('plus')}</button></div><div class="seg" role="group" aria-label="Units">${[['spoons', 'Spoons'], ['ml', 'ml'], ['g', 'g']].map(([k, l]) => `<button data-act="units" data-v="${k}">${l}</button>`).join('')}</div></div><div id="pp"></div><p class="note" id="un"></p><ul class="ings" id="ings"></ul><p class="note" style="margin-top:10px">Tap an ingredient to see it bigger and where to buy it.</p>
-  <div class="acts"><button class="btn d full" data-act="tolist" data-id="${esc(r.id)}">${ic('shopping-basket')}Add to shopping list</button><button class="btn full" data-act="pdf" data-id="${esc(r.id)}">${ic('file-down')}One-page PDF</button></div></section>
+  <div class="acts"><button class="btn d full" data-act="tolist" data-id="${esc(r.id)}">${ic('shopping-basket')}Add to shopping list</button><button class="btn full" data-act="ate" data-id="${esc(r.id)}">${ic('apple')}I ate this, add to diary</button><button class="btn full" data-act="pdf" data-id="${esc(r.id)}">${ic('file-down')}One-page PDF</button></div></section>
   <section><h2>Method</h2><ol class="steps" id="steps"></ol>${awakeB()}
   ${r.tip ? `<div class="box"><h3>${ic('lightbulb')}Tip</h3><p>${esc(r.tip)}</p></div>` : ''}${r.history ? `<div class="box hist"><h3>${ic('landmark')}A bit of history</h3><p>${esc(r.history)}</p></div>` : ''}<div class="box" id="nut"></div>
   ${own ? `<div class="acts"><button class="btn danger" data-act="delphoto" data-id="${esc(r.id)}">${ic('trash-2')}Remove my photo</button></div>` : r.img ? `<p class="credit">${credit(r.img)}</p>` : ''}
@@ -138,7 +140,7 @@ function cook(id) {
   const s = r.steps[cookAt], last = cookAt === N, used = s ? [...new Set(C.stepParts(s[0], E.get(id), 1, 'g').filter(p => p.e).map(p => p.e))].filter(e => e.id !== 'water') : [];
   view.innerHTML = `<div class="cook"><div class="ck"><button class="ib" data-act="endcook" data-id="${esc(id)}" aria-label="Stop cooking">${ic('x')}</button><span class="ttl">${esc(r.name)}</span><button class="wake" role="switch" data-act="awake" aria-checked="${wantAwake}" aria-label="Keep the screen on">${ic('sun', 's')}<span>${wantAwake ? 'Screen stays on' : 'Screen can sleep'}</span></button></div>
   <div class="pg" role="img" aria-label="${last ? 'All steps done' : `Step ${cookAt + 1} of ${N}`}">${r.steps.map((_, i) => `<i class="${i <= cookAt ? 'on' : ''}"></i>`).join('')}</div>
-  ${last ? `<div class="stage done"><h1>Bon appétit !</h1><p class="blurb">How did it go?</p><div class="track">${starsB(r)}${madeB(r)}</div><label class="btn">${ic('camera')}Add my photo<input class="vh" type="file" accept="image/*" data-photo="${esc(id)}"></label></div>`
+  ${last ? `<div class="stage done"><h1>Bon appétit !</h1><p class="blurb">How did it go?</p><div class="track">${starsB(r)}${madeB(r)}</div><button class="btn d" data-act="ate" data-id="${esc(id)}">${ic('apple')}Add to my food diary</button><label class="btn">${ic('camera')}Add my photo<input class="vh" type="file" accept="image/*" data-photo="${esc(id)}"></label></div>`
     : `<div class="stage"><p class="no">Step ${cookAt + 1} of ${N}</p><p class="big" id="big" tabindex="-1">${stepHTML(s, r)}</p>${used.length ? `<div class="used">${used.map(e => `<button data-act="ing" data-id="${e.id}">${pic(sources(e.def.img, 250), '')}<span><b>${esc(C.amount(e, factor(r), S().units))}</b><small lang="fr">${esc(e.def.fr)}</small></span></button>`).join('')}</div>` : ''}${timerB(r, cookAt)}</div>`}
   <div class="nav"><button class="btn" data-act="prev" aria-label="Previous step" ${cookAt ? '' : 'disabled style="visibility:hidden"'}>${ic('arrow-left')}</button><button class="btn p" data-act="${last ? 'endcook' : 'next'}" data-id="${esc(id)}">${last ? 'Finish' : cookAt === N - 1 ? 'Done' : 'Next step'}${last ? '' : ic('arrow-right')}</button></div></div>`;
   setAwake();
@@ -220,6 +222,7 @@ function edit(id) {
   <label>Ingredients <small>One per line, for example: 250 g flour, sifted</small><textarea name="ing" rows="8" required>${esc(n ? '' : E.get(r.id).map(C.lineOf).join('\n'))}</textarea></label>
   <label>Steps <small>One per line. Add “(10 min)” at the end to get a timer</small><textarea name="steps" rows="8" required>${esc(r.steps.map(s => C.stepParts(s[0], n ? [] : E.get(r.id), 1, 'g').map(p => p.t).join('') + (s[1] ? ` (${s[1]} min)` : '')).join('\n'))}</textarea></label>
   <label>Short description <small>Optional</small><textarea name="blurb" rows="2" maxlength="600">${esc(r.blurb)}</textarea></label><label>Tip <small>Optional</small><textarea name="tip" rows="2" maxlength="600">${esc(r.tip)}</textarea></label><label>History <small>Optional, for French dishes</small><textarea name="history" rows="2" maxlength="600">${esc(r.history)}</textarea></label>
+  <fieldset class="fs" style="margin:0"><legend>Nutrition per serving</legend><p class="note" style="margin-bottom:10px">Optional. Leave it empty and the site works it out from ingredients it knows.</p><div class="g2">${[['kcal', 'Energy (kcal)'], ['protein', 'Protein (g)'], ['carbs', 'Carbs (g)'], ['fat', 'Fat (g)'], ['fibre', 'Fibre (g)'], ['salt', 'Salt (g)']].map(([k, l]) => `<label>${l}<input name="n_${k}" inputmode="decimal" autocomplete="off" value="${r.nutrition?.[k] ?? ''}"></label>`).join('')}</div></fieldset>
   <label class="tick"><input type="checkbox" name="veg" ${r.veg ? 'checked' : ''}>Veggie</label><fieldset class="fs"><legend>Kit you need</legend><div class="opts">${Object.entries(C.EQUIP).map(([k, l]) => `<label class="tick chip"><input type="checkbox" name="equip" value="${k}" ${(r.equip || []).includes(k) ? 'checked' : ''}>${l}</label>`).join('')}</div></fieldset>
   <p class="err" id="ferr" role="alert"></p><div class="g2"><a class="btn" href="#${n ? 'add' : 'r-' + esc(id)}">Cancel</a><button class="btn p">Save recipe</button></div></form></div></div>`;
 }
@@ -229,7 +232,8 @@ function submit(form) {
   try {
     const raw = { name: d.get('name'), fr: d.get('fr'), course: d.get('course'), protein: d.get('protein'), veg: d.has('veg'), equip: d.getAll('equip'), serves: d.get('serves') || 4, prep: d.get('prep'), cook: d.get('cook'), rest: d.get('rest'), blurb: d.get('blurb'), tip: d.get('tip'), history: d.get('history'), ing: lines('ing'), steps: lines('steps').map(s => { const m = s.match(/^(.*?)\s*\((\d+)\s*min(?:ute)?s?\)\.?$/i); return m ? [m[1], +m[2]] : [s]; }) };
     if (+d.get('ovenc')) raw.oven = { c: d.get('ovenc'), mode: old?.oven?.mode }; if (+d.get('airc')) raw.airfryer = { c: d.get('airc') };
-    if (old) { raw.nutrition = old.nutrition; raw.photo = old.photo; raw.local = old.local; raw.yield = old.yield;
+    const nv = readValues(k => d.get('n_' + k)); if (nv.some(v => v != null)) { if (nv[0] == null) throw Error('If you add nutrition, fill in the energy too.'); raw.nutrition = Object.fromEntries(KEYS.map((k, i) => [k, nv[i]]).filter(v => v[1] != null)); }
+    if (old) { raw.photo = old.photo; raw.local = old.local; raw.yield = old.yield;
       // keep the French names of ingredients that aren't in the built-in list
       const fr = Object.fromEntries(old.ing.filter(x => x.en && x.fr).map(x => [C.norm(C.short(x.en)), x.fr])); raw.ing = raw.ing.map(l => { const p = C.parseLine(l, ING); if (p && p.en && fr[C.norm(p.en)]) p.fr = fr[C.norm(p.en)]; return p; }).filter(Boolean);
       // amounts in the steps go back to being live, so they still follow servings and units
@@ -246,7 +250,7 @@ function people(n) { S().people = Math.min(20, Math.max(0, n)); keep(); const r 
 function settings() {
   const all = [...BASE.filter(r => r.img).map(r => [r.name, r.img]), ...Object.entries(ING).filter(([, d]) => d.img).map(([, d]) => [C.short(d.en), d.img])];
   openSheet(`${head('Settings')}<h3 style="margin:0 0 8px">How many of you usually eat?</h3>${peopleB()}<p class="note" style="margin:8px 0 18px">Recipes open for this many people. Cakes, tarts, dips and other whole batches keep their own size. You can still change it on each recipe.</p><div class="acts" style="margin-top:0">${awakeB()}</div>
-  <h3 style="margin:24px 0 6px">Backup</h3><p class="note">Favourites, ratings, your photos and your own recipes are saved on this device only. To move them to another phone or laptop, download a backup here and open it there.</p><div class="acts"><button class="btn" data-act="backup">${ic('download')}Download backup</button><label class="btn">${ic('upload')}Restore a backup<input class="vh" type="file" accept="application/json,.json" id="restore"></label></div><p class="note" style="margin-top:8px">Restoring replaces what's on this device.</p>
+  <h3 style="margin:24px 0 6px">Backup</h3><p class="note">Favourites, ratings, your food diary, your photos and your own recipes are saved on this device only. To move them to another phone or laptop, download a backup here and open it there.</p><div class="acts"><button class="btn" data-act="backup">${ic('download')}Download backup</button><label class="btn">${ic('upload')}Restore a backup<input class="vh" type="file" accept="application/json,.json" id="restore"></label></div><p class="note" style="margin-top:8px">Restoring replaces what's on this device.</p>
   <h3 style="margin:24px 0 6px">Credits</h3><p class="note">Nutrition: Anses, Ciqual table 2025. Icons: Lucide. Photos: Wikimedia Commons. Each link opens the photo's author and licence. Photos are resized, nothing else.</p><details><summary>All photo credits</summary><ul class="links">${all.map(([n, p]) => `<li><a href="${commons(p)}" target="_blank" rel="noopener">${esc(n)}</a>${LOCAL[p.k]?.a ? `<br><span class="note">${esc(LOCAL[p.k].a)}, ${esc(LOCAL[p.k].l)}</span>` : ''}</li>`).join('')}</ul></details>`);
 }
 function download(blob, name) { const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 6e4); }
@@ -260,10 +264,11 @@ async function pdf(r, b) {
 async function copy(t, ok) { try { await navigator.clipboard.writeText(t); toast(ok); } catch { openSheet(`${head('Copy this')}<div class="form"><label>Select it all and copy<textarea rows="12" readonly>${esc(t)}</textarea></label></div>`); const a = $('#sheetbody textarea'); a.focus(); a.select(); } }
 const ask = (t, p, yes, act, id = '') => openSheet(`${head(t)}<p>${p}</p><div class="g2" style="margin-top:18px"><button class="btn" data-act="close">Keep it</button><button class="btn d" data-act="${act}" data-id="${esc(id)}">${yes}</button></div>`);
 
+const Diary = makeDiary({ $, esc, ic, S, keep, toast, head, openSheet, closeSheet, view, get, route: () => route(), entries: id => E.get(id), all: () => ALL, ing: () => ING });
 /* ---------- events ---------- */
 const flip = (k, v) => { F[k] = F[k] === v ? (typeof v === 'number' ? 0 : typeof v === 'boolean' ? false : '') : v; }, flipIn = (k, v) => { F[k] = F[k].includes(v) ? F[k].filter(x => x !== v) : [...F[k], v]; };
 const repaint = (sel, html) => document.querySelectorAll(sel).forEach(x => { x.outerHTML = html; });
-const A = {
+const A = { ...Diary.actions,
   close: closeSheet, filters: filterSheet, settings, clear() { F = blank(); home(); }, clearsheet() { F = { ...blank(), q: F.q }; filterSheet(); results(); },
   course: b => { F.course = b.dataset.v; results(); }, protein: b => { flipIn('protein', b.dataset.v); results(); }, veg() { F.veg = !F.veg; results(); },
   seelocal() { F.local = true; results(); scrollTo(0, 0); }, seequick() { F.time = 20; results(); scrollTo(0, 0); },
@@ -290,7 +295,7 @@ function serve(b, d) { const r = get(b.dataset.id), n = Math.min(100, Math.max(1
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled && A[b.dataset.act]) A[b.dataset.act](b); });
 let qt; document.addEventListener('input', e => { if (e.target.id === 'q') { F.q = e.target.value; clearTimeout(qt); qt = setTimeout(results, 120); } });
 document.addEventListener('keydown', e => { if (e.target.id === 'q' && e.key === 'Enter') { e.target.blur(); } });
-document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'form') submit(e.target); });
+document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'form') submit(e.target); else Diary.submit(e.target); });
 document.addEventListener('change', async e => {
   const t = e.target, f = t.files?.[0]; if (!f) return;
   if (t.dataset.photo) { const id = t.dataset.photo; toast('Saving your photo…'); try { await Db.setPhoto(id, await Db.shrink(f)); toast('Your photo is saved'); const n = route(); if (n.id === id && n.name === 'r') recipe(id); } catch { toast("Couldn't read that photo. Try a JPEG or PNG."); } t.value = ''; }
@@ -298,12 +303,12 @@ document.addEventListener('change', async e => {
 });
 
 /* ---------- router ---------- */
-const route = () => { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch { /* keep as is */ } const m = h.match(/^(r|cook|edit)-(.+)$/); return m ? { name: m[1], id: m[2] } : { name: ['saved', 'list', 'add'].includes(h) ? h : 'home' }; };
+const route = () => { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch { /* keep as is */ } const m = h.match(/^(r|cook|edit)-(.+)$/); return m ? { name: m[1], id: m[2] } : { name: ['saved', 'list', 'add', 'diary'].includes(h) ? h : 'home' }; };
 const go = h => { location.hash = h; };
 let cur = '';
 function render() {
   const r = route(); document.body.classList.toggle('incook', r.name === 'cook'); document.body.classList.toggle('inrec', r.name === 'r'); document.title = 'La Popote'; closeSheet();
-  ({ home, saved, list, add, r: () => recipe(r.id), cook: () => cook(r.id), edit: () => edit(r.id) })[r.name]();
+  ({ home, saved, list, add, diary: Diary.open, r: () => recipe(r.id), cook: () => cook(r.id), edit: () => edit(r.id) })[r.name]();
   const tab = { r: 'home', cook: 'home', edit: 'add' }[r.name] || r.name;
   document.querySelectorAll('#tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); setAwake();
 }

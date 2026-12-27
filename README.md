@@ -17,7 +17,7 @@ Then open http://localhost:8000. Double-clicking `index.html` won't work, browse
 
 ## Where your stuff is saved
 
-Favourites, ticks, ratings, your photos, your own recipes and the shopping list stay in the browser on that device. Use **Settings, Download backup** to move them to another device.
+Favourites, ticks, ratings, your food diary and targets, your photos, your own recipes and the shopping list stay in the browser on that device. Use **Settings, Download backup** to move them to another device.
 
 ## Adding recipes
 
@@ -37,5 +37,6 @@ Checks: `node tools/test-core.mjs`
 ## Sources
 
 - Nutrition: Anses, Ciqual table 2025, per 100 g of raw ingredient. Baking powder salt is my estimate, Ciqual has no figure.
+- Diary targets: EU reference intakes by default, Mifflin-St Jeor when you calculate your own, 30 g fibre (Anses), 5 g salt at most (WHO).
 - Photos: Wikimedia Commons. Author and licence are linked under each photo and listed in Settings.
 - Fonts: Gabarito and Figtree (SIL Open Font License). Icons: Lucide (ISC). PDF: jsPDF (MIT).

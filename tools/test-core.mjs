@@ -29,4 +29,15 @@ const good = C.readImport('Sure!\n```json\n{"name":"Leeks","ing":[["butter",30,"
 eq(good.id, 'my-leeks'); eq(good.ing.length, 3); eq(good.steps[1][1], 10); eq(good.course, 'main');
 for (const bad of ['hello', '{', '{"name":"x"}', '{"name":"","ing":["a"],"steps":["b"]}', '[]', '{"name":"x","ing":[null],"steps":["b"]}', 'null']) assert.throws(() => C.readImport(bad, ING), bad);
 eq(C.readImport('{"name":"x","photo":"javascript:alert(1)","ing":[["__proto__",1,"g"],["constructor",2,"g"]],"steps":["b"]}', ING)[0].photo, undefined);
+const N = await import('../js/nutri.js');
+eq(N.num('12,5'), 12.5); eq(N.num(''), null); eq(N.num('0'), 0); assert(Number.isNaN(N.num('abc'))); assert(Number.isNaN(N.num('-5')));
+assert.deepEqual(N.perPortion([400, 10, null, 5, 0, 1], '100', 150), [600, 15, null, 7.5, 0, 1.5]);
+assert.deepEqual(N.totals([{ q: 2, v: [100, 5, 1, 1, null, 0] }, { q: .5, v: [100, 5, 1, 1, 2, 0] }]).t.slice(0, 2), [250, 12.5]); eq(N.totals([{ q: 1, v: [1, 1, 1, 1, null, 1] }]).miss[4], 1);
+{ const t = N.targetsFor({ sex: 'm', age: 36, height: 180, weight: 75, activity: 2 }); eq(t[0], 2900); eq(t[1], 98); assert(Math.abs(t[1] * 4 + t[2] * 4 + t[3] * 9 - t[0]) < 15); } // 10*75+6.25*180-180+5 = 1700, x1.7 = 2890
+for (const b of [{ age: 15 }, { height: 1.8 }, { weight: 0 }, { age: null }]) assert.throws(() => N.targetsFor({ sex: 'm', age: 36, height: 180, weight: 75, activity: 0, ...b }));
+assert.throws(() => N.checkTargets([900, 50, 200, 60, 30, 5])); assert.throws(() => N.checkTargets([2000, null, 200, 60, 30, 5]));
+eq(N.verdict(1900, 2000, 0).k, 'ok'); eq(N.verdict(1000, 2000, 0).t, '1000 kcal to go'); eq(N.verdict(2500, 2000, 0).k, 'over'); eq(N.verdict(80, 50, 1).k, 'ok'); eq(N.verdict(6, 5, 5).k, 'over');
+eq(N.shift('2026-12-31', 1), '2027-01-01'); eq(N.shift('2027-03-28', 1), '2027-03-29'); eq(N.shift('2027-10-31', -1), '2027-10-30');
+{ const w = N.week({ '2026-12-27': [{ q: 1, v: [2000, 50, 1, 1, 1, 1] }], '2026-12-25': [{ q: 1, v: [1000, 30, 1, 1, 1, 1] }] }, '2026-12-27'); eq(w.on, 2); eq(w.avg[0], 1500); eq(w.days.length, 7); }
+assert.deepEqual(N.tidyDiary({ x: [], '2026-01-01': [null, { id: 1, q: -1, v: [1, 1, 1, 1, 1, 1] }, { id: 'a', q: 1, v: 'no' }] }), {}); eq(N.tidyMeals([{ id: 1, name: 'A', v: [1, 2, 3, 4, 5, 6] }, {}]).length, 1); eq(N.tidyTargets([5, 1, 1, 1, 1, 1]), null);
 console.log('core OK. Worst spoon rounding', (worst * 100).toFixed(0) + '%');

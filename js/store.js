@@ -1,11 +1,13 @@
 // Everything personal lives in this browser: small stuff in localStorage, your photos in IndexedDB.
+import { tidyDiary, tidyMeals, tidyTargets } from './nutri.js';
 const KEY = 'popote.v1';
-const fresh = () => ({ fav: {}, made: {}, rate: {}, serves: {}, units: 'spoons', people: 2, awake: true, list: [], custom: [] });
+const fresh = () => ({ fav: {}, made: {}, rate: {}, serves: {}, units: 'spoons', people: 2, awake: true, list: [], custom: [], diary: {}, meals: [], targets: null });
 const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
 export function shape(d) {
   const s = fresh(); if (!isObj(d)) return s;
   for (const k of ['fav', 'made', 'rate', 'serves']) if (isObj(d[k])) s[k] = d[k];
   for (const k of ['list', 'custom']) if (Array.isArray(d[k])) s[k] = d[k].filter(isObj);
+  s.diary = tidyDiary(d.diary); s.meals = tidyMeals(d.meals); s.targets = tidyTargets(d.targets);
   if (['spoons', 'ml', 'g'].includes(d.units)) s.units = d.units;
   if (Number.isInteger(d.people) && d.people >= 0 && d.people <= 20) s.people = d.people;
   if (typeof d.awake === 'boolean') s.awake = d.awake;
