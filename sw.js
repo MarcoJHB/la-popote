@@ -1,5 +1,5 @@
 // Makes the site work offline. Pages and data: network first, so updates show up straight away. Photos: cache first.
-const V = 'popote-v1', P = 'popote-photos-v1';
+const V = 'popote-v2', P = 'popote-photos-v1';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/core.js', 'js/store.js', 'js/pdf.js', 'data/recipes.json', 'data/ingredients.json', 'img/manifest.json', 'icons/sprite.svg', 'icons/icon-192.png', 'fonts/gabarito.woff2', 'fonts/figtree.woff2', 'fonts/figtree-400.ttf', 'fonts/figtree-700.ttf', 'vendor/jspdf.umd.min.js', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('popote') && x !== V && x !== P).map(x => caches.delete(x)))).then(() => self.clients.claim())));

@@ -91,7 +91,7 @@ function filterSheet() {
 }
 
 /* ---------- recipe ---------- */
-const ingRow = (e, k, i) => { const a = C.amount(e, k, S().units), info = !e.def.custom && e.id !== 'water', inner = `${pic(sources(e.def.img, 250), '')}<span><b>${esc(C.label(e, k))}</b>${e.def.fr ? `<span class="f" lang="fr">${esc(e.def.fr)}</span>` : ''}${e.note ? `<span class="n">${esc(e.note)}</span>` : ''}</span><span class="a">${esc(a)}</span>`; return `<li>${info ? `<button data-act="ing" data-id="${e.id}">${inner}</button>` : `<div class="r">${inner}</div>`}</li>`; };
+const ingRow = (e, k, i) => { const a = C.amount(e, k, S().units), info = !e.def.custom && e.id !== 'water', inner = `${pic(sources(e.def.img, 250), '')}<span><b>${esc(C.label(e, k))}</b>${e.def.fr ? `<span class="f" lang="fr">${esc(e.def.fr)}</span>` : ''}${e.note ? `<span class="n">${esc(C.noteFor(e.note, k))}</span>` : ''}</span><span class="a">${esc(a)}</span>`; return `<li>${info ? `<button data-act="ing" data-id="${e.id}">${inner}</button>` : `<div class="r">${inner}</div>`}</li>`; };
 const stepHTML = (s, r) => C.stepParts(s[0], E.get(r.id), factor(r), S().units).map(p => p.e ? `<strong>${esc(p.t)}</strong>` : esc(p.t)).join('');
 const timerB = (r, i) => { const m = r.steps[i][1]; return m ? `<button class="tb" data-act="timer" data-m="${m}" data-l="${esc(r.name)}, step ${i + 1}">${ic('timer')}Start ${C.mins(m)} timer</button>` : ''; };
 const awakeB = () => { const ok = 'wakeLock' in navigator; return `<button class="awake" role="switch" data-act="awake" aria-checked="${wantAwake}"><span>Keep the screen on<small>${ok ? 'So you never unlock your phone with floury hands' : "This browser can't do it. Change auto-lock in your phone settings"}</small></span><span class="sw"></span></button>`; };

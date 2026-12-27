@@ -4,7 +4,7 @@ GitHub runs this by itself on every push (see .github/workflows/deploy.yml). Onl
 import json,os,re,sys,time,html,urllib.request,urllib.parse,urllib.error
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); IMG=os.path.join(R,'img')
 API=os.environ.get('COMMONS_API','https://commons.wikimedia.org/w/api.php')
-UA='LaPopoteRecipeSite/1.0 (https://github.com/MarcoJHB; personal recipe site) python-urllib'
+UA='LaPopoteRecipeSite/1.0 (https://github.com/MarcoJHB/la-popote; personal recipe site) python-urllib'
 def get(u,tries=6):
     for n in range(tries):
         try:

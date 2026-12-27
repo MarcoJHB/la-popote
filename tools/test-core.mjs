@@ -18,6 +18,7 @@ let worst = 0; for (let ml = 2; ml <= 120; ml += .1) { const er = Math.abs(val(C
 for (const r of R) for (const k of [.25, .5, 1, 1.5, 2, 3]) for (const m of ['spoons', 'ml', 'g']) { const en = r.ing.map(x => C.entry(x, ING)); for (const x of en) { const a = C.amount(x, k, m); assert(a && !/NaN|undefined|^0 /.test(a), r.id + x.id + a); }
   for (const s of r.steps) { const t = C.stepParts(s[0], en, k, m).map(p => p.t).join(''); assert(!/[{}]|undefined|NaN/.test(t), t); } }
 for (const r of R) { const n = C.nutrition(r, r.ing.map(x => C.entry(x, ING))); eq(n.known, n.total); assert(n.v[0] > 100 && n.v[0] < 1000); }
+eq(C.noteFor('1 tin, keep the liquid', .5), '½ tin, keep the liquid'); eq(C.noteFor('in 8 slices', .5), 'in 4 slices'); eq(C.noteFor('2 steaks, about 2 cm thick', .5), '1 steak, about 2 cm thick'); eq(C.noteFor('in 2 cm cubes', 2), 'in 2 cm cubes'); eq(C.noteFor('1 bottle', 1 / 3), '⅓ bottle'); eq(C.noteFor('2 tins', .5), '1 tin');
 const P = s => C.parseLine(s, ING);
 assert.deepEqual(P('250 g flour'), { q: 250, u: 'g', i: 'flour' }); assert.deepEqual(P('2 eggs'), { q: 2, u: 'pc', i: 'egg' }); assert.deepEqual(P('1 tbsp olive oil, for frying'), { q: 15, u: 'ml', note: 'for frying', i: 'olive_oil' });
 assert.deepEqual(P('2 cloves of garlic'), { q: 2, u: 'pc', i: 'garlic' }); assert.deepEqual(P('1 1/2 tsp salt'), { q: 7.5, u: 'ml', i: 'salt' }); assert.deepEqual(P('1,5 kg potatoes'), { q: 1500, u: 'g', i: 'potato' }); assert.deepEqual(P('½ tsp cumin'), { q: 2.5, u: 'ml', i: 'cumin' });

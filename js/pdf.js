@@ -40,7 +40,7 @@ export async function makePDF(r, entries, { serves, units, photos }) {
     for (const e of entries) {
       const a = C.amount(e, k, units), pt = 9.2 * z, start = y;
       const ah = a ? text(a, M, aw - 2, pt, { bold: true }) : 0;
-      let h = text(C.label(e, k) + (e.note ? ', ' + e.note : ''), M + aw, lw - aw, pt); y += h;
+      let h = text(C.label(e, k) + (e.note ? ', ' + C.noteFor(e.note, k) : ''), M + aw, lw - aw, pt); y += h;
       if (e.def.fr && e.id !== 'water') { h = text(e.def.fr, M + aw, lw - aw, 8 * z, { col: SEA }); y += h; }
       y = Math.max(y, start + ah) + 1.1 * z;
     }

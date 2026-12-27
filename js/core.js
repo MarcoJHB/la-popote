@@ -64,6 +64,11 @@ export function label(e, k = 1) {
   const many = e.u === 'pc' && e.q * k > 1.01;
   return (many && e.def.pl ? e.def.pl : e.def.en);
 }
+// "1 tin" or "in 8 slices" in a note has to follow the servings too
+export function noteFor(note, k) {
+  if (!note || Math.abs(k - 1) < 1e-6) return note;
+  return note.replace(/\b(\d+|half a) (thick )?(tin|bottle|sachet|pot|slice|steak|portion|fillet)s?\b/g, (_, n, t, w) => { const v = (n === 'half a' ? .5 : +n) * k; return frac(v) + ' ' + (t || '') + w + (v > 1.01 ? 's' : ''); });
+}
 export const short = s => s.replace(/\s*\([^)]*\)/g, '').trim();
 export const phrase = (e, k, mode) => { const a = amount(e, k, mode); return (a ? a + ' ' : '') + short(label(e, k)); };
 export const noArticle = fr => fr.replace(/^(les|le|la)\s+/i, '').replace(/^l['’]/i, '');
