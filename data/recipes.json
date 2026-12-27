@@ -1,0 +1,3137 @@
+[
+ {
+  "id": "gougeres",
+  "batch": true,
+  "name": "Cheese gougères",
+  "fr": "Gougères au comté",
+  "course": "apero",
+  "protein": "cheese",
+  "veg": true,
+  "equip": [
+   "oven",
+   "hob"
+  ],
+  "prep": 20,
+  "cook": 25,
+  "rest": 5,
+  "serves": 6,
+  "yield": "about 24 puffs",
+  "oven": {
+   "c": 180,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Gruyère_Cheese_Gougères.jpg",
+   "h": "4/40",
+   "k": "403b297aaa"
+  },
+  "blurb": "Hollow, crispy, cheesy puffs. They look clever but it's one saucepan and a wooden spoon.",
+  "history": "Gougères come from Burgundy, where wine cellars still hand them out warm during tastings.",
+  "ing": [
+   [
+    "milk",
+    125,
+    "ml"
+   ],
+   [
+    "water",
+    125,
+    "ml"
+   ],
+   [
+    "butter",
+    100,
+    "g",
+    "cut in cubes"
+   ],
+   [
+    "salt",
+    3,
+    "g"
+   ],
+   [
+    "flour",
+    150,
+    "g"
+   ],
+   [
+    "egg",
+    4,
+    "pc"
+   ],
+   [
+    "comte",
+    120,
+    "g",
+    "finely grated"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 180°C fan. Line two trays with baking paper."
+   ],
+   [
+    "Put {milk}, {water}, {butter} and the salt in a saucepan. Bring to a boil on medium heat so the butter has melted by the time it bubbles."
+   ],
+   [
+    "Take it off the heat, tip in all of {flour} at once and beat hard with a wooden spoon until you have a smooth ball."
+   ],
+   [
+    "Put the pan back on low heat and stir for 1 minute to dry the dough. A thin film on the bottom of the pan is what you want.",
+    1
+   ],
+   [
+    "Let it cool for 5 minutes so the eggs don't scramble.",
+    5
+   ],
+   [
+    "Beat in the eggs one at a time. It looks split at first, keep going. You're done when the dough falls off the spoon in a thick V."
+   ],
+   [
+    "Stir in the pepper and most of the cheese. Spoon walnut-size heaps onto the trays with space between them, then top with the rest of the cheese."
+   ],
+   [
+    "Bake for 25 minutes until deep golden. Don't open the door before 20 minutes or they'll collapse.",
+    25
+   ]
+  ],
+  "tip": "Freeze them raw on the tray, then bag them. They bake from frozen in about 30 minutes."
+ },
+ {
+  "id": "tapenade",
+  "batch": true,
+  "name": "Black olive tapenade",
+  "fr": "Tapenade noire",
+  "course": "apero",
+  "protein": "fish",
+  "equip": [
+   "food processor"
+  ],
+  "prep": 10,
+  "cook": 0,
+  "rest": 0,
+  "serves": 6,
+  "img": {
+   "f": "Cuillere_de_tapenade.jpg",
+   "h": "6/61",
+   "k": "612de370f8",
+   "w": 931
+  },
+  "blurb": "Ten minutes, zero cooking. Everything goes in the food processor.",
+  "history": "The name comes from tapeno, the Provençal word for capers. A Marseille chef called Meynier is credited with the recipe in 1880.",
+  "ing": [
+   [
+    "olives",
+    200,
+    "g"
+   ],
+   [
+    "capers",
+    30,
+    "g",
+    "drained"
+   ],
+   [
+    "anchovies",
+    30,
+    "g",
+    "about 6 fillets"
+   ],
+   [
+    "garlic",
+    1,
+    "pc"
+   ],
+   [
+    "lemon_juice",
+    10,
+    "ml"
+   ],
+   [
+    "olive_oil",
+    60,
+    "ml"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ],
+   [
+    "baguette",
+    1,
+    "pc",
+    "sliced, to serve"
+   ]
+  ],
+  "steps": [
+   [
+    "Check the olives for stones, even if the pack says pitted. A stone will wreck the blade."
+   ],
+   [
+    "Put {olives}, {capers}, {anchovies}, {garlic} and {lemon_juice} in the food processor. Pulse 6 to 8 times until chopped."
+   ],
+   [
+    "With the motor running, pour in {olive_oil} slowly. Stop while it's still a bit chunky."
+   ],
+   [
+    "Add the pepper and taste. You won't need salt, the olives and anchovies have plenty."
+   ],
+   [
+    "Toast the baguette slices and serve."
+   ]
+  ],
+  "tip": "Covered with a thin layer of olive oil, it keeps for a week in the fridge."
+ },
+ {
+  "id": "camembert-roti",
+  "batch": true,
+  "name": "Baked camembert with honey",
+  "fr": "Camembert rôti au miel",
+  "course": "apero",
+  "protein": "cheese",
+  "veg": true,
+  "equip": [
+   "air fryer"
+  ],
+  "prep": 5,
+  "cook": 12,
+  "rest": 2,
+  "serves": 4,
+  "airfryer": {
+   "c": 160
+  },
+  "img": {
+   "f": "Baked_Camembert_with_truffle_oil,_honey_&_toast_-_Long_Man_Inn_2024-12-18.jpg",
+   "h": "1/14",
+   "k": "1410d67112"
+  },
+  "blurb": "A whole cheese you dip bread in. Hard to mess up, impossible to stop eating.",
+  "history": "Legend says Marie Harel made the first Camembert in Normandy in 1791, helped by a priest hiding from the Revolution.",
+  "ing": [
+   [
+    "camembert",
+    1,
+    "pc"
+   ],
+   [
+    "garlic",
+    1,
+    "pc",
+    "in thin slivers"
+   ],
+   [
+    "rosemary",
+    2,
+    "g"
+   ],
+   [
+    "honey",
+    20,
+    "g"
+   ],
+   [
+    "walnuts",
+    20,
+    "g",
+    "roughly chopped"
+   ],
+   [
+    "baguette",
+    1,
+    "pc",
+    "torn or sliced"
+   ]
+  ],
+  "steps": [
+   [
+    "Take the camembert out of its box and remove all the paper. Sit it in a small ovenproof dish that fits snugly."
+   ],
+   [
+    "Score the top in a criss-cross, about 1 cm deep. Push {garlic} and the rosemary into the cuts."
+   ],
+   [
+    "Air fry at 160°C for 10 to 12 minutes, until the middle wobbles when you nudge the dish.",
+    12
+   ],
+   [
+    "Drizzle with {honey} and scatter over {walnuts}. Leave it for 2 minutes, the middle is lava.",
+    2
+   ],
+   [
+    "Dip the bread straight in."
+   ]
+  ],
+  "tip": "No air fryer free? 15 minutes in the oven at 180°C does the same job."
+ },
+ {
+  "id": "houmous",
+  "batch": true,
+  "name": "Smooth hummus",
+  "fr": "Houmous maison",
+  "course": "apero",
+  "protein": "pulses",
+  "veg": true,
+  "equip": [
+   "food processor"
+  ],
+  "prep": 10,
+  "cook": 0,
+  "rest": 0,
+  "serves": 6,
+  "img": {
+   "f": "Hummus_with_Olive_Oil.jpg",
+   "h": "e/e8",
+   "k": "e8e1001669"
+  },
+  "blurb": "Better than the tub from the shop, and about a third of the price.",
+  "ing": [
+   [
+    "chickpeas",
+    265,
+    "g",
+    "1 tin, keep the liquid"
+   ],
+   [
+    "tahini",
+    60,
+    "g"
+   ],
+   [
+    "lemon_juice",
+    30,
+    "ml"
+   ],
+   [
+    "garlic",
+    1,
+    "pc"
+   ],
+   [
+    "cumin",
+    2,
+    "g"
+   ],
+   [
+    "salt",
+    3,
+    "g"
+   ],
+   [
+    "water",
+    45,
+    "ml",
+    "ice cold"
+   ],
+   [
+    "olive_oil",
+    30,
+    "ml"
+   ],
+   [
+    "paprika",
+    1,
+    "g"
+   ],
+   [
+    "parsley",
+    5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Blitz {tahini} and {lemon_juice} on their own for 1 minute. It goes thick and pale, and that's the trick to a smooth hummus.",
+    1
+   ],
+   [
+    "Add {garlic}, {cumin} and {salt} and blitz again."
+   ],
+   [
+    "Add {chickpeas} and run the machine for 2 minutes. Scrape down the sides halfway.",
+    2
+   ],
+   [
+    "With the motor on, pour in the cold water bit by bit until it's silky."
+   ],
+   [
+    "Spread on a plate, make a swirl with a spoon, then finish with {olive_oil}, the paprika and the parsley."
+   ]
+  ],
+  "tip": "For an extra smooth one, rub the chickpeas in a tea towel first to get the skins off."
+ },
+ {
+  "id": "cake-jambon",
+  "batch": true,
+  "name": "Savoury ham and olive cake",
+  "fr": "Cake salé jambon-olives",
+  "course": "apero",
+  "protein": "pork",
+  "equip": [
+   "oven"
+  ],
+  "prep": 15,
+  "cook": 45,
+  "rest": 10,
+  "serves": 8,
+  "oven": {
+   "c": 170,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Cake_au_jambon.jpg",
+   "h": "7/78",
+   "k": "783ee72d8a"
+  },
+  "blurb": "What every French person brings to a picnic. One bowl, one loaf tin.",
+  "history": "The French borrowed the English word for this savoury loaf. It really took off in 2000 with Sophie Dudemaine's book Les Cakes de Sophie.",
+  "ing": [
+   [
+    "flour",
+    180,
+    "g"
+   ],
+   [
+    "baking_powder",
+    11,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "egg",
+    3,
+    "pc"
+   ],
+   [
+    "milk",
+    100,
+    "ml"
+   ],
+   [
+    "olive_oil",
+    80,
+    "ml"
+   ],
+   [
+    "comte",
+    100,
+    "g",
+    "grated"
+   ],
+   [
+    "ham",
+    150,
+    "g",
+    "in small cubes"
+   ],
+   [
+    "olives",
+    80,
+    "g",
+    "halved"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 170°C fan. Line a loaf tin with baking paper."
+   ],
+   [
+    "Whisk {flour} and {baking_powder} in a big bowl. Make a well and add the eggs, {milk} and {olive_oil}. Mix until just smooth."
+   ],
+   [
+    "Fold in {comte}, {ham}, {olives} and the pepper. No salt, the ham and olives bring enough."
+   ],
+   [
+    "Pour into the tin and bake for 45 minutes. A knife in the middle should come out clean.",
+    45
+   ],
+   [
+    "Cool in the tin for 10 minutes, then lift it out. Cut into slices, then cubes for the apéro.",
+    10
+   ]
+  ],
+  "tip": "It slices better the next day."
+ },
+ {
+  "id": "veloute-potimarron",
+  "batch": true,
+  "name": "Red kuri squash soup",
+  "fr": "Velouté de potimarron",
+  "course": "starter",
+  "protein": "none",
+  "veg": true,
+  "equip": [
+   "soup maker"
+  ],
+  "prep": 10,
+  "cook": 25,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "DSC_7126_Creamy_pumpkin_soup_garnished_with_a_swirl_of_cream_and_chopped_herbs_served_in_a_white_soup_cup.jpg",
+   "h": "c/cc",
+   "k": "cc01b7ac4c"
+  },
+  "blurb": "Chop, press a button, walk away. Tastes a bit like chestnuts.",
+  "history": "The name potimarron mixes potiron (pumpkin) and marron (chestnut), because that's what it tastes like.",
+  "ing": [
+   [
+    "potimarron",
+    600,
+    "g",
+    "in 2 cm cubes, skin on"
+   ],
+   [
+    "potato",
+    150,
+    "g",
+    "peeled, in 2 cm cubes"
+   ],
+   [
+    "onion",
+    1,
+    "pc",
+    "roughly chopped"
+   ],
+   [
+    "stock_cube",
+    1,
+    "pc"
+   ],
+   [
+    "water",
+    700,
+    "ml"
+   ],
+   [
+    "creme",
+    80,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Scrub the squash, halve it and scoop out the seeds. Cut it into 2 cm cubes. The skin goes soft, so leave it on."
+   ],
+   [
+    "Put {potimarron}, {potato}, {onion} and the crumbled stock cube in the soup maker."
+   ],
+   [
+    "Add {water}. Stay between the MIN and MAX lines on your machine, even if that means less water."
+   ],
+   [
+    "Run the smooth soup programme, usually about 25 minutes.",
+    25
+   ],
+   [
+    "Stir in {creme} and the pepper, then taste for salt. Swirl a bit more cream on top if you're showing off."
+   ]
+  ],
+  "tip": "No soup maker? Simmer it all in a pan for 20 minutes, let it cool a little, then blend."
+ },
+ {
+  "id": "soupe-oignon",
+  "name": "French onion soup",
+  "fr": "Soupe à l'oignon gratinée",
+  "course": "starter",
+  "protein": "cheese",
+  "equip": [
+   "hob",
+   "oven"
+  ],
+  "prep": 15,
+  "cook": 65,
+  "rest": 0,
+  "serves": 4,
+  "oven": {
+   "c": 220,
+   "mode": "grill"
+  },
+  "img": {
+   "f": "Soupe_à_l'oignon.jpg",
+   "h": "5/5a",
+   "k": "5a0b4d2df9"
+  },
+  "blurb": "Cheap onions, a bit of patience and a lid of melted cheese.",
+  "history": "The version with grilled cheese was the late-night meal around Les Halles, the old Paris food market.",
+  "ing": [
+   [
+    "onion",
+    6,
+    "pc",
+    "thinly sliced"
+   ],
+   [
+    "butter",
+    40,
+    "g"
+   ],
+   [
+    "sunflower_oil",
+    15,
+    "ml"
+   ],
+   [
+    "flour",
+    15,
+    "g"
+   ],
+   [
+    "white_wine",
+    150,
+    "ml"
+   ],
+   [
+    "water",
+    1000,
+    "ml",
+    "hot"
+   ],
+   [
+    "stock_beef",
+    2,
+    "pc"
+   ],
+   [
+    "thyme",
+    2,
+    "g"
+   ],
+   [
+    "bay",
+    1,
+    "pc"
+   ],
+   [
+    "baguette",
+    0.5,
+    "pc",
+    "in 8 slices"
+   ],
+   [
+    "comte",
+    120,
+    "g",
+    "grated"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Melt {butter} with {sunflower_oil} in a heavy pot on medium-low heat. Add all the onions with a pinch of salt."
+   ],
+   [
+    "Cook for 40 minutes, stirring every 5. They should end up soft and the colour of caramel. If they catch, add a splash of water.",
+    40
+   ],
+   [
+    "Stir in {flour} for 1 minute. Pour in {white_wine} and scrape the bottom of the pot, that's where the flavour is.",
+    1
+   ],
+   [
+    "Add {water}, the crumbled stock cubes, thyme and bay. Simmer for 20 minutes.",
+    20
+   ],
+   [
+    "Toast the baguette slices. Turn the oven grill to high, around 220°C."
+   ],
+   [
+    "Take out the bay leaf. Ladle into ovenproof bowls, float the toast on top and cover with {comte}."
+   ],
+   [
+    "Grill for 3 to 5 minutes until bubbling and brown. The bowls will be very hot.",
+    4
+   ]
+  ],
+  "tip": "For a veggie version use vegetable stock cubes. Slice the onions in the food processor and save yourself the tears."
+ },
+ {
+  "id": "chevre-chaud",
+  "name": "Warm goat cheese salad",
+  "fr": "Salade de chèvre chaud",
+  "course": "starter",
+  "protein": "cheese",
+  "veg": true,
+  "equip": [
+   "air fryer"
+  ],
+  "prep": 10,
+  "cook": 5,
+  "rest": 0,
+  "serves": 4,
+  "airfryer": {
+   "c": 200
+  },
+  "img": {
+   "f": "Salade_mesclun_et_chèvre_chaud_sur_toasts.jpg",
+   "h": "d/d0",
+   "k": "d0153e3bd6"
+  },
+  "blurb": "The bistro starter, done in 15 minutes.",
+  "history": "A brasserie classic built on small Loire Valley goat cheeses. The best known, Crottin de Chavignol, got its protected AOC status in 1976.",
+  "ing": [
+   [
+    "crottin",
+    4,
+    "pc",
+    "halved across the middle"
+   ],
+   [
+    "baguette",
+    0.5,
+    "pc",
+    "in 8 slices"
+   ],
+   [
+    "honey",
+    20,
+    "g"
+   ],
+   [
+    "thyme",
+    1,
+    "g"
+   ],
+   [
+    "salad",
+    120,
+    "g"
+   ],
+   [
+    "walnuts",
+    40,
+    "g"
+   ],
+   [
+    "olive_oil",
+    45,
+    "ml"
+   ],
+   [
+    "vinegar",
+    15,
+    "ml"
+   ],
+   [
+    "mustard",
+    5,
+    "g"
+   ],
+   [
+    "salt",
+    1,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Shake {vinegar}, {mustard}, the salt and pepper in a jar. Add {olive_oil} and shake again. That's a proper French vinaigrette."
+   ],
+   [
+    "Put half a cheese on each slice of bread, cut side up. Drizzle with {honey} and sprinkle with thyme."
+   ],
+   [
+    "Air fry at 200°C for 4 to 5 minutes, until the cheese is golden and the edges of the bread are crisp.",
+    5
+   ],
+   [
+    "Toss {salad} and {walnuts} with the dressing at the last second so the leaves stay crunchy."
+   ],
+   [
+    "Put the hot toasts on top and eat right away."
+   ]
+  ],
+  "tip": "Add fried lardons and it's a full lunch."
+ },
+ {
+  "id": "celeri-remoulade",
+  "name": "Celeriac remoulade",
+  "fr": "Céleri rémoulade",
+  "course": "starter",
+  "protein": "none",
+  "veg": true,
+  "equip": [
+   "food processor"
+  ],
+  "prep": 15,
+  "cook": 0,
+  "rest": 30,
+  "serves": 4,
+  "img": {
+   "f": "Celeri_remoulade_classique.jpg",
+   "h": "5/51",
+   "k": "519f21e2fb"
+  },
+  "blurb": "The French answer to coleslaw. Crunchy, mustardy, ready ahead of time.",
+  "history": "A staple of French deli counters and school canteens, so most people here grew up eating it.",
+  "ing": [
+   [
+    "celeriac",
+    500,
+    "g",
+    "peeled"
+   ],
+   [
+    "lemon_juice",
+    20,
+    "ml"
+   ],
+   [
+    "mayo",
+    100,
+    "g"
+   ],
+   [
+    "creme",
+    30,
+    "g"
+   ],
+   [
+    "mustard",
+    15,
+    "g"
+   ],
+   [
+    "capers",
+    10,
+    "g"
+   ],
+   [
+    "parsley",
+    5,
+    "g"
+   ],
+   [
+    "salt",
+    2,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Cut the peeled celeriac into chunks that fit the food processor tube. Grate with the coarse disc."
+   ],
+   [
+    "Toss straight away with {lemon_juice} so it doesn't go brown."
+   ],
+   [
+    "Mix {mayo}, {creme}, {mustard}, the salt and pepper in a big bowl."
+   ],
+   [
+    "Add the celeriac, {capers} and {parsley} and toss well."
+   ],
+   [
+    "Chill for 30 minutes. It softens a little and the flavour settles.",
+    30
+   ]
+  ],
+  "tip": "Add a grated apple if you like it sweeter."
+ },
+ {
+  "id": "gambas-ail",
+  "name": "Garlic prawns",
+  "fr": "Crevettes à l'ail",
+  "course": "starter",
+  "protein": "seafood",
+  "equip": [
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 6,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "Gambas_al_ajillo.jpg",
+   "h": "6/65",
+   "k": "65c2ff28d5"
+  },
+  "blurb": "Six minutes in the pan. You mop up the oil with bread, and that's the best part.",
+  "ing": [
+   [
+    "prawns",
+    400,
+    "g",
+    "thawed and patted dry"
+   ],
+   [
+    "olive_oil",
+    60,
+    "ml"
+   ],
+   [
+    "garlic",
+    4,
+    "pc",
+    "thinly sliced"
+   ],
+   [
+    "paprika",
+    2,
+    "g"
+   ],
+   [
+    "salt",
+    2,
+    "g"
+   ],
+   [
+    "lemon_juice",
+    15,
+    "ml"
+   ],
+   [
+    "parsley",
+    10,
+    "g"
+   ],
+   [
+    "baguette",
+    1,
+    "pc",
+    "to serve"
+   ]
+  ],
+  "steps": [
+   [
+    "Dry the prawns really well with kitchen paper. Wet prawns steam instead of frying."
+   ],
+   [
+    "Put {olive_oil} and {garlic} in a cold pan. Heat gently for 3 minutes until the garlic just starts to turn gold.",
+    3
+   ],
+   [
+    "Turn the heat to medium-high. Add {prawns}, {paprika} and {salt}. Cook for 1 to 2 minutes a side, until pink all the way through.",
+    3
+   ],
+   [
+    "Take it off the heat. Stir in {lemon_juice} and {parsley}."
+   ],
+   [
+    "Serve in the pan with the bread."
+   ]
+  ],
+  "tip": "Pull them off as soon as they curl into a C. A tight O means overcooked."
+ },
+ {
+  "id": "crepes",
+  "name": "Crêpes",
+  "fr": "Crêpes sucrées",
+  "course": "breakfast",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "blender",
+   "hob"
+  ],
+  "prep": 5,
+  "cook": 30,
+  "rest": 30,
+  "serves": 4,
+  "yield": "about 12 crêpes",
+  "img": {
+   "f": "Crepes_dsc07085.jpg",
+   "h": "0/09",
+   "k": "09cd6a964f"
+  },
+  "blurb": "The blender makes a lump-free batter in 30 seconds. The first one always fails, that's normal.",
+  "history": "The French eat crêpes for la Chandeleur on 2 February. You're meant to flip one while holding a coin, for a year of good luck with money.",
+  "ing": [
+   [
+    "milk",
+    500,
+    "ml"
+   ],
+   [
+    "egg",
+    4,
+    "pc"
+   ],
+   [
+    "flour",
+    250,
+    "g"
+   ],
+   [
+    "butter",
+    50,
+    "g",
+    "melted"
+   ],
+   [
+    "vanilla_sugar",
+    7.5,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "salt",
+    2,
+    "g"
+   ],
+   [
+    "sunflower_oil",
+    10,
+    "ml",
+    "for the pan"
+   ]
+  ],
+  "steps": [
+   [
+    "Put {milk} and the eggs in the blender first, then {flour}, {butter}, {vanilla_sugar} and the salt. Liquids first stops the flour sticking."
+   ],
+   [
+    "Blend for 30 seconds. Scrape down the sides and blend for 10 more."
+   ],
+   [
+    "Rest the batter in the fridge for 30 minutes. The crêpes come out softer.",
+    30
+   ],
+   [
+    "Heat a non-stick pan on medium-high. Wipe it with a little oil on kitchen paper."
+   ],
+   [
+    "Pour in a small ladle of batter and swirl fast to cover the pan. Cook for about 1 minute until the edges lift, flip, then 30 more seconds.",
+    1
+   ],
+   [
+    "Stack them on a plate under a tea towel to keep them soft. Repeat."
+   ]
+  ],
+  "tip": "Butter and sugar is the classic. For a local twist, add a splash of Pineau des Charentes to the batter."
+ },
+ {
+  "id": "omelette",
+  "batch": true,
+  "name": "French herb omelette",
+  "fr": "Omelette aux fines herbes",
+  "course": "breakfast",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 5,
+  "cook": 3,
+  "rest": 0,
+  "serves": 1,
+  "img": {
+   "f": "FoodOmelete.jpg",
+   "h": "b/b1",
+   "k": "b1c4b999e2"
+  },
+  "blurb": "Three minutes. Learn this one and you'll always have dinner.",
+  "history": "The most famous one is on Mont-Saint-Michel, where La Mère Poulard opened in 1888 and fed omelettes to hungry pilgrims.",
+  "ing": [
+   [
+    "egg",
+    3,
+    "pc"
+   ],
+   [
+    "butter",
+    15,
+    "g"
+   ],
+   [
+    "chives",
+    4,
+    "g"
+   ],
+   [
+    "parsley",
+    4,
+    "g"
+   ],
+   [
+    "salt",
+    1,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Beat the eggs with a fork, with {chives}, {parsley}, the salt and pepper. About 20 seconds is enough."
+   ],
+   [
+    "Melt {butter} in a 20 cm non-stick pan on medium-high heat. Wait until it foams but isn't brown."
+   ],
+   [
+    "Pour in the eggs. Shake the pan and stir with a spatula for about 30 seconds until you see soft curds."
+   ],
+   [
+    "Stop stirring and leave it for 20 to 30 seconds. The top should still look a bit wet."
+   ],
+   [
+    "Tilt the pan, fold the omelette over itself and roll it onto a plate."
+   ]
+  ],
+  "tip": "Cook one omelette at a time, even for a crowd. Eggs that are still runny aren't a good idea if you're pregnant, so cook it through in that case."
+ },
+ {
+  "id": "pain-perdu",
+  "name": "Brioche French toast",
+  "fr": "Pain perdu",
+  "course": "breakfast",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 5,
+  "cook": 10,
+  "rest": 0,
+  "serves": 2,
+  "img": {
+   "f": "FrenchToast.JPG",
+   "h": "4/42",
+   "k": "42483bd163"
+  },
+  "blurb": "Stale brioche turned into the best breakfast of the week.",
+  "history": "Pain perdu means lost bread. It was a way to save a stale loaf that would otherwise go in the bin.",
+  "ing": [
+   [
+    "brioche",
+    200,
+    "g",
+    "4 thick slices"
+   ],
+   [
+    "egg",
+    2,
+    "pc"
+   ],
+   [
+    "milk",
+    150,
+    "ml"
+   ],
+   [
+    "sugar",
+    20,
+    "g"
+   ],
+   [
+    "vanilla_sugar",
+    7.5,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "cinnamon",
+    1,
+    "g"
+   ],
+   [
+    "butter",
+    30,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Whisk the eggs, {milk}, {sugar}, {vanilla_sugar} and the cinnamon in a wide shallow dish."
+   ],
+   [
+    "Soak the brioche slices for about 30 seconds a side. Fresh brioche needs less or it falls apart."
+   ],
+   [
+    "Melt half of the butter in a pan on medium heat. Fry two slices for 2 to 3 minutes a side until golden.",
+    3
+   ],
+   [
+    "Wipe the pan, add the rest of the butter and do the other two.",
+    3
+   ],
+   [
+    "Eat hot, with fruit, honey or caramel au beurre salé."
+   ]
+  ],
+  "tip": "Keep the heat at medium. Too hot and the sugar burns before the middle is cooked."
+ },
+ {
+  "id": "granola",
+  "batch": true,
+  "name": "Honey nut granola",
+  "fr": "Granola au miel",
+  "course": "breakfast",
+  "protein": "none",
+  "veg": true,
+  "equip": [
+   "oven"
+  ],
+  "prep": 10,
+  "cook": 30,
+  "rest": 30,
+  "serves": 10,
+  "yield": "1 big jar",
+  "oven": {
+   "c": 150,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Granola,_yogurt,_fruit._(16696981528).jpg",
+   "h": "9/94",
+   "k": "9490e88b63",
+   "w": 640
+  },
+  "blurb": "One tray, two weeks of breakfast.",
+  "ing": [
+   [
+    "oats",
+    300,
+    "g"
+   ],
+   [
+    "almonds",
+    100,
+    "g",
+    "roughly chopped"
+   ],
+   [
+    "walnuts",
+    50,
+    "g",
+    "roughly chopped"
+   ],
+   [
+    "cinnamon",
+    3,
+    "g"
+   ],
+   [
+    "salt",
+    1,
+    "g"
+   ],
+   [
+    "honey",
+    80,
+    "g"
+   ],
+   [
+    "sunflower_oil",
+    40,
+    "ml"
+   ],
+   [
+    "raisins",
+    80,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 150°C fan. Line a big tray with baking paper."
+   ],
+   [
+    "Mix {oats}, {almonds}, {walnuts}, the cinnamon and salt in a big bowl."
+   ],
+   [
+    "Warm {honey} with {sunflower_oil} for a minute so it runs, then stir it through until everything is coated."
+   ],
+   [
+    "Press onto the tray in one flat layer. Bake for 15 minutes.",
+    15
+   ],
+   [
+    "Turn it gently, press it flat again, then bake for 10 to 15 minutes more until golden.",
+    12
+   ],
+   [
+    "Leave it alone to cool for 30 minutes. That's how you get clusters.",
+    30
+   ],
+   [
+    "Break it up and add {raisins}. They go in at the end because they burn in the oven."
+   ]
+  ],
+  "tip": "Keeps for 3 weeks in a sealed jar. The nutrition is for the granola on its own, without the yogurt and fruit."
+ },
+ {
+  "id": "shakshuka",
+  "name": "Shakshuka",
+  "fr": "Chakchouka",
+  "course": "breakfast",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 30,
+  "rest": 0,
+  "serves": 3,
+  "img": {
+   "f": "Shakshuka_by_Calliopejen1.jpg",
+   "h": "1/18",
+   "k": "183b9a604f"
+  },
+  "blurb": "Eggs cooked in spicy tomato sauce. One pan, good any time of day.",
+  "ing": [
+   [
+    "olive_oil",
+    30,
+    "ml"
+   ],
+   [
+    "onion",
+    1,
+    "pc",
+    "sliced"
+   ],
+   [
+    "red_pepper",
+    1,
+    "pc",
+    "sliced"
+   ],
+   [
+    "garlic",
+    3,
+    "pc",
+    "chopped"
+   ],
+   [
+    "tomato_paste",
+    20,
+    "g"
+   ],
+   [
+    "cumin",
+    3,
+    "g"
+   ],
+   [
+    "paprika",
+    5,
+    "g"
+   ],
+   [
+    "tomatoes_tin",
+    800,
+    "g",
+    "2 tins"
+   ],
+   [
+    "salt",
+    3,
+    "g"
+   ],
+   [
+    "egg",
+    6,
+    "pc"
+   ],
+   [
+    "coriander",
+    10,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat {olive_oil} in a wide pan on medium. Cook {onion} and {red_pepper} for 10 minutes until soft.",
+    10
+   ],
+   [
+    "Add {garlic}, {tomato_paste}, {cumin} and {paprika}. Stir for 1 minute until it smells great.",
+    1
+   ],
+   [
+    "Pour in {tomatoes_tin} and {salt}. Simmer for 10 minutes until it's thick enough to hold a groove when you drag a spoon through.",
+    10
+   ],
+   [
+    "Make 6 little wells and crack an egg into each one."
+   ],
+   [
+    "Cover and cook on low for 6 to 8 minutes, until the whites are set. Give it 2 more minutes if you want firm yolks.",
+    7
+   ],
+   [
+    "Scatter over {coriander} and serve from the pan with bread."
+   ]
+  ],
+  "tip": "The sauce freezes well. Make double and just add eggs next time."
+ },
+ {
+  "id": "mouclade",
+  "name": "La Rochelle curried mussels",
+  "fr": "Mouclade charentaise",
+  "course": "main",
+  "protein": "seafood",
+  "local": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 25,
+  "cook": 20,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "Moules_à_la_charentaise.jpg",
+   "h": "2/20",
+   "k": "202ecfa48f"
+  },
+  "blurb": "The dish of the town you live in. Mussels in a creamy, lightly curried sauce.",
+  "history": "The curry is said to come from La Rochelle's days as a trading port, when sailors brought spices home from their voyages.",
+  "ing": [
+   [
+    "mussels",
+    2000,
+    "g"
+   ],
+   [
+    "shallot",
+    3,
+    "pc",
+    "finely chopped"
+   ],
+   [
+    "garlic",
+    1,
+    "pc",
+    "chopped"
+   ],
+   [
+    "white_wine",
+    200,
+    "ml"
+   ],
+   [
+    "butter",
+    30,
+    "g"
+   ],
+   [
+    "flour",
+    15,
+    "g"
+   ],
+   [
+    "curry",
+    5,
+    "g"
+   ],
+   [
+    "creme",
+    150,
+    "g"
+   ],
+   [
+    "egg",
+    1,
+    "pc",
+    "yolk only"
+   ],
+   [
+    "parsley",
+    10,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Rinse the mussels in cold water and pull off the beards. Throw away any that are broken, and any open ones that don't close when you tap them."
+   ],
+   [
+    "Put half of the shallots and {white_wine} in a big pot on high heat. When it boils, add the mussels and cover."
+   ],
+   [
+    "Cook for 4 to 5 minutes, shaking the pot twice, until they've opened. Throw away any that stayed shut.",
+    5
+   ],
+   [
+    "Lift the mussels into a dish and cover them. Strain the juice through a fine sieve and leave the grit behind."
+   ],
+   [
+    "Melt {butter} in a pan. Cook {garlic} and the rest of the shallots for 2 minutes. Stir in {flour} and {curry} for 1 minute.",
+    3
+   ],
+   [
+    "Whisk in about 300 ml of the mussel juice, a bit at a time. Simmer for 5 minutes until it coats a spoon.",
+    5
+   ],
+   [
+    "Off the heat, mix {creme} with the egg yolk, then whisk it into the sauce. Warm on low without boiling or the yolk will scramble."
+   ],
+   [
+    "Taste before you add any salt, mussel juice is salty. Pour over the mussels and finish with {parsley} and the pepper."
+   ]
+  ],
+  "tip": "Buy the mussels the same day, from the fishmongers at the Marché central. Swap a splash of the wine for Pineau des Charentes if you have a bottle open."
+ },
+ {
+  "id": "poulet-roti",
+  "batch": true,
+  "name": "Roast chicken and potatoes",
+  "fr": "Poulet rôti et pommes de terre",
+  "course": "main",
+  "protein": "chicken",
+  "equip": [
+   "oven"
+  ],
+  "prep": 15,
+  "cook": 75,
+  "rest": 10,
+  "serves": 4,
+  "oven": {
+   "c": 200,
+   "mode": "static"
+  },
+  "img": {
+   "f": "Roasted_chicken_and_potatoes.JPG",
+   "h": "c/cd",
+   "k": "cd5951a910"
+  },
+  "blurb": "Everything in one tray. The potatoes cook in the chicken fat, enough said.",
+  "history": "Poulet du dimanche is the classic French Sunday lunch. King Henri IV is said to have wanted every family to have a hen in the pot on Sundays.",
+  "ing": [
+   [
+    "chicken_whole",
+    1500,
+    "g"
+   ],
+   [
+    "potato",
+    800,
+    "g",
+    "halved"
+   ],
+   [
+    "butter",
+    40,
+    "g",
+    "soft"
+   ],
+   [
+    "thyme",
+    4,
+    "g"
+   ],
+   [
+    "lemon",
+    1,
+    "pc",
+    "halved"
+   ],
+   [
+    "garlic",
+    6,
+    "pc",
+    "skin on"
+   ],
+   [
+    "olive_oil",
+    30,
+    "ml"
+   ],
+   [
+    "salt",
+    6,
+    "g"
+   ],
+   [
+    "pepper",
+    1,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Take the chicken out of the fridge 30 minutes before. Heat the oven to 200°C (normal heat, not fan)."
+   ],
+   [
+    "Pat the chicken dry. Rub {butter}, half of the salt, the pepper and thyme all over. Put the lemon halves inside."
+   ],
+   [
+    "Toss {potato} and {garlic} with {olive_oil} and the rest of the salt in a big roasting dish. Sit the chicken in the middle."
+   ],
+   [
+    "Roast for 1 hour 15 minutes. Turn the potatoes and spoon the juices over the chicken halfway.",
+    75
+   ],
+   [
+    "Check it's done. A thermometer in the thickest part of the thigh should say 74°C, or the juices should run clear with no pink."
+   ],
+   [
+    "Rest the chicken for 10 minutes before you cut it. Leave the potatoes in the switched-off oven.",
+    10
+   ]
+  ],
+  "tip": "In the XXL air fryer, cook it breast side down for 30 minutes at 170°C, then flip it for about 30 more. Same 74°C check."
+ },
+ {
+  "id": "quiche-lorraine",
+  "batch": true,
+  "name": "Quiche Lorraine",
+  "fr": "Quiche lorraine",
+  "course": "main",
+  "protein": "pork",
+  "equip": [
+   "oven",
+   "hob"
+  ],
+  "prep": 15,
+  "cook": 40,
+  "rest": 10,
+  "serves": 6,
+  "oven": {
+   "c": 180,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Quiche_de_Lorraine.jpg",
+   "h": "4/43",
+   "k": "4352dbd1fd"
+  },
+  "blurb": "Shop-bought pastry, five minutes of whisking, done.",
+  "history": "From Lorraine, next to Germany. The word quiche likely comes from Kuchen, German for cake, and purists will tell you there's no cheese in it.",
+  "ing": [
+   [
+    "short_pastry",
+    1,
+    "pc"
+   ],
+   [
+    "lardons",
+    200,
+    "g"
+   ],
+   [
+    "egg",
+    4,
+    "pc"
+   ],
+   [
+    "creme",
+    200,
+    "g"
+   ],
+   [
+    "milk",
+    100,
+    "ml"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 180°C fan. Unroll the pastry into a 26 to 28 cm tart dish, keeping its paper underneath. Prick the base with a fork."
+   ],
+   [
+    "Bake the empty base for 8 minutes so it doesn't go soggy.",
+    8
+   ],
+   [
+    "Fry {lardons} in a dry pan for 5 minutes until golden. Drain them on kitchen paper.",
+    5
+   ],
+   [
+    "Whisk the eggs, {creme}, {milk} and the pepper. Skip the salt, the lardons have it covered."
+   ],
+   [
+    "Scatter the lardons over the base and pour the egg mix on top."
+   ],
+   [
+    "Bake for 30 minutes until puffed and golden, with a slight wobble in the middle.",
+    30
+   ],
+   [
+    "Rest for 10 minutes so it slices cleanly.",
+    10
+   ]
+  ],
+  "tip": "Goes with a green salad. Reheat slices in the air fryer at 160°C for 5 minutes, never the microwave."
+ },
+ {
+  "id": "boeuf-bourguignon",
+  "name": "Beef bourguignon",
+  "fr": "Bœuf bourguignon",
+  "course": "main",
+  "protein": "beef",
+  "equip": [
+   "hob"
+  ],
+  "prep": 30,
+  "cook": 180,
+  "rest": 0,
+  "serves": 6,
+  "img": {
+   "f": "Beef_bourguignon_NYT.jpg",
+   "h": "2/29",
+   "k": "29fe79c9d4"
+  },
+  "blurb": "Half an hour of work, then three hours of the house smelling amazing.",
+  "history": "A Burgundy stew that used the local red wine to soften tough cuts. Chef Auguste Escoffier put it in his 1903 cookbook and it became a restaurant classic.",
+  "ing": [
+   [
+    "beef_stew",
+    1200,
+    "g"
+   ],
+   [
+    "lardons",
+    150,
+    "g"
+   ],
+   [
+    "sunflower_oil",
+    15,
+    "ml"
+   ],
+   [
+    "onion",
+    2,
+    "pc",
+    "chopped"
+   ],
+   [
+    "carrot",
+    4,
+    "pc",
+    "in thick slices"
+   ],
+   [
+    "garlic",
+    2,
+    "pc",
+    "chopped"
+   ],
+   [
+    "flour",
+    30,
+    "g"
+   ],
+   [
+    "tomato_paste",
+    20,
+    "g"
+   ],
+   [
+    "red_wine",
+    750,
+    "ml",
+    "1 bottle"
+   ],
+   [
+    "water",
+    250,
+    "ml"
+   ],
+   [
+    "stock_beef",
+    1,
+    "pc"
+   ],
+   [
+    "thyme",
+    3,
+    "g"
+   ],
+   [
+    "bay",
+    2,
+    "pc"
+   ],
+   [
+    "butter",
+    30,
+    "g"
+   ],
+   [
+    "mushrooms",
+    250,
+    "g",
+    "halved"
+   ],
+   [
+    "salt",
+    3,
+    "g"
+   ],
+   [
+    "pepper",
+    1,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Pat the beef dry. Fry {lardons} in a big heavy pot until golden, then lift them out and leave the fat."
+   ],
+   [
+    "Add {sunflower_oil}. Brown the beef on high heat in 3 batches, about 5 minutes each. Don't crowd the pot or it'll boil.",
+    15
+   ],
+   [
+    "Lower the heat. Cook {onion}, {carrot} and {garlic} for 5 minutes. Stir in {flour} and {tomato_paste} for 1 minute.",
+    6
+   ],
+   [
+    "Pour in {red_wine} and scrape up the brown bits. Add {water}, the crumbled stock cube, thyme, bay, salt and pepper. Put the beef and lardons back in."
+   ],
+   [
+    "Bring to a gentle bubble, cover, then keep it on the lowest heat for 2 hours 30 minutes. Stir now and then.",
+    150
+   ],
+   [
+    "Meanwhile fry {mushrooms} in {butter} for 8 minutes until brown.",
+    8
+   ],
+   [
+    "Add the mushrooms for the last 15 minutes with the lid off so the sauce thickens. The beef should fall apart with a fork.",
+    15
+   ]
+  ],
+  "tip": "Make it the day before. It's better reheated, and that's a fact."
+ },
+ {
+  "id": "steak-frites",
+  "name": "Steak frites",
+  "fr": "Steak frites",
+  "course": "main",
+  "protein": "beef",
+  "equip": [
+   "air fryer",
+   "hob"
+  ],
+  "prep": 15,
+  "cook": 30,
+  "rest": 5,
+  "serves": 2,
+  "airfryer": {
+   "c": 180
+  },
+  "img": {
+   "f": "Reel_and_Brand_-_September_2021_-_Sarah_Stierch_05.jpg",
+   "h": "9/9a",
+   "k": "9a5b1ee527"
+  },
+  "blurb": "Proper chips from the air fryer and a steak basted in garlic butter.",
+  "history": "France and Belgium both claim it. In 1957 the writer Roland Barthes said steak was as much a part of being French as wine.",
+  "ing": [
+   [
+    "potato_fry",
+    600,
+    "g",
+    "in 1 cm chips"
+   ],
+   [
+    "sunflower_oil",
+    20,
+    "ml"
+   ],
+   [
+    "steak",
+    400,
+    "g",
+    "2 steaks, about 2 cm thick"
+   ],
+   [
+    "butter",
+    30,
+    "g"
+   ],
+   [
+    "garlic",
+    2,
+    "pc",
+    "crushed"
+   ],
+   [
+    "thyme",
+    2,
+    "g"
+   ],
+   [
+    "salt",
+    4,
+    "g"
+   ],
+   [
+    "pepper",
+    1,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Take the steaks out of the fridge. Soak the chips in cold water for 10 minutes to get rid of the starch, then dry them really well.",
+    10
+   ],
+   [
+    "Toss the chips with half of the oil. Air fry at 180°C for 18 minutes, shaking twice.",
+    18
+   ],
+   [
+    "Turn up to 200°C for 5 more minutes until golden. Salt them straight away.",
+    5
+   ],
+   [
+    "While they finish, get a heavy pan very hot. Pat the steaks dry, season them and rub with the rest of the oil."
+   ],
+   [
+    "Sear for 2 minutes a side for rare, 3 for medium, 4 for well done.",
+    4
+   ],
+   [
+    "Lower the heat, add {butter}, {garlic} and the thyme, and spoon the foaming butter over the steaks for 1 minute.",
+    1
+   ],
+   [
+    "Rest the steaks for 5 minutes on a warm plate, then pour the butter over.",
+    5
+   ]
+  ],
+  "tip": "At the butcher, saignant is rare, à point is medium rare to medium and bien cuit is well done. Bleu is barely cooked."
+ },
+ {
+  "id": "croque-monsieur",
+  "name": "Croque-monsieur",
+  "fr": "Croque-monsieur",
+  "course": "main",
+  "protein": "pork",
+  "equip": [
+   "air fryer",
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 13,
+  "rest": 0,
+  "serves": 2,
+  "airfryer": {
+   "c": 190
+  },
+  "img": {
+   "f": "Croque_monsieur.jpg",
+   "h": "3/3e",
+   "k": "3e70530b26"
+  },
+  "blurb": "A ham and cheese toastie that went to a good school.",
+  "history": "The popular story puts the first one in a café on the boulevard des Capucines in Paris in 1910. Put a fried egg on top and it's a croque-madame.",
+  "ing": [
+   [
+    "butter",
+    20,
+    "g"
+   ],
+   [
+    "flour",
+    15,
+    "g"
+   ],
+   [
+    "milk",
+    150,
+    "ml"
+   ],
+   [
+    "comte",
+    100,
+    "g",
+    "grated"
+   ],
+   [
+    "bread",
+    4,
+    "pc"
+   ],
+   [
+    "mustard",
+    10,
+    "g"
+   ],
+   [
+    "ham",
+    90,
+    "g",
+    "2 slices"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Melt {butter} in a small pan. Stir in {flour} for 1 minute, then whisk in {milk} bit by bit. Keep whisking for 3 to 4 minutes until thick. That's a béchamel.",
+    4
+   ],
+   [
+    "Take it off the heat, add the pepper and a third of the cheese."
+   ],
+   [
+    "Spread {mustard} on two slices of bread. Add the ham, another third of the cheese, and close with the other slices."
+   ],
+   [
+    "Spread the béchamel on top and cover with the rest of the cheese."
+   ],
+   [
+    "Air fry at 190°C for 7 to 8 minutes until brown and bubbling.",
+    8
+   ]
+  ],
+  "tip": "If your air fryer has a strong fan, pin the top slice with a toothpick so it doesn't fly off."
+ },
+ {
+  "id": "saumon-haricots",
+  "name": "Salmon with lemon butter and green beans",
+  "fr": "Saumon, beurre citronné et haricots verts",
+  "course": "main",
+  "protein": "fish",
+  "equip": [
+   "air fryer",
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 25,
+  "rest": 0,
+  "serves": 2,
+  "airfryer": {
+   "c": 180
+  },
+  "img": {
+   "f": "-2018-12-16_Pan_fried_Samon_with_crushed_new_potato's_and_green_beans,_Cromer.JPG",
+   "h": "1/14",
+   "k": "1495976f85"
+  },
+  "blurb": "Weeknight dinner that looks like you tried.",
+  "ing": [
+   [
+    "potato",
+    300,
+    "g",
+    "halved"
+   ],
+   [
+    "green_beans",
+    300,
+    "g",
+    "trimmed"
+   ],
+   [
+    "salmon",
+    300,
+    "g",
+    "2 portions"
+   ],
+   [
+    "olive_oil",
+    10,
+    "ml"
+   ],
+   [
+    "butter",
+    30,
+    "g"
+   ],
+   [
+    "lemon_juice",
+    15,
+    "ml"
+   ],
+   [
+    "capers",
+    15,
+    "g"
+   ],
+   [
+    "parsley",
+    5,
+    "g"
+   ],
+   [
+    "salt",
+    2,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Put {potato} in a pan of cold salted water. Bring to a boil and cook for 9 minutes.",
+    9
+   ],
+   [
+    "Add {green_beans} to the same pan and cook for 6 more minutes, until both are tender. Drain it all.",
+    6
+   ],
+   [
+    "Meanwhile rub the salmon with {olive_oil}, the salt and pepper. Air fry skin side down at 180°C for 8 to 10 minutes, until it flakes easily.",
+    9
+   ],
+   [
+    "Melt {butter} in the empty pan until it foams. Take it off the heat, then add {lemon_juice}, {capers} and {parsley}."
+   ],
+   [
+    "Crush the potatoes a little with a fork, add the beans and salmon, and pour the butter over."
+   ]
+  ],
+  "tip": "Ask the fishmonger for « deux pavés de saumon avec la peau, s'il vous plaît »."
+ },
+ {
+  "id": "ratatouille",
+  "name": "Baked ratatouille",
+  "fr": "Ratatouille au four",
+  "course": "main",
+  "protein": "none",
+  "veg": true,
+  "equip": [
+   "oven",
+   "hob",
+   "food processor"
+  ],
+  "prep": 25,
+  "cook": 65,
+  "rest": 0,
+  "serves": 4,
+  "oven": {
+   "c": 180,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Ratatouille_home_cooked.jpg",
+   "h": "3/37",
+   "k": "37aa75ecce",
+   "w": 903
+  },
+  "blurb": "The sliced and layered version, like in the film. The food processor does the slicing.",
+  "history": "From Nice. The name comes from words meaning to stir, because the original is a chunky farmers' stew and not neat slices.",
+  "ing": [
+   [
+    "onion",
+    1,
+    "pc",
+    "chopped"
+   ],
+   [
+    "red_pepper",
+    1,
+    "pc",
+    "in small cubes"
+   ],
+   [
+    "garlic",
+    3,
+    "pc",
+    "chopped"
+   ],
+   [
+    "olive_oil",
+    45,
+    "ml"
+   ],
+   [
+    "tomatoes_tin",
+    400,
+    "g",
+    "1 tin"
+   ],
+   [
+    "thyme",
+    3,
+    "g"
+   ],
+   [
+    "bay",
+    1,
+    "pc"
+   ],
+   [
+    "aubergine",
+    1,
+    "pc",
+    "a thin one"
+   ],
+   [
+    "courgette",
+    2,
+    "pc"
+   ],
+   [
+    "tomato",
+    4,
+    "pc"
+   ],
+   [
+    "salt",
+    4,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat a third of the oil in a pan. Cook {onion} and {red_pepper} on medium for 10 minutes until soft. Add {garlic} for 1 minute.",
+    11
+   ],
+   [
+    "Add {tomatoes_tin}, the thyme, bay and half of the salt. Simmer for 8 minutes, then take out the bay leaf and spread the sauce in a baking dish.",
+    8
+   ],
+   [
+    "Heat the oven to 180°C fan. Slice {aubergine}, {courgette} and {tomato} about 3 mm thick with the slicing disc or a knife."
+   ],
+   [
+    "Stand the slices up in the sauce, alternating the colours, and work round in a spiral."
+   ],
+   [
+    "Brush with the rest of the oil, add the remaining salt and the pepper, and cover with baking paper."
+   ],
+   [
+    "Bake for 30 minutes covered, then 15 minutes uncovered.",
+    45
+   ]
+  ],
+  "tip": "Best in summer when the market is full of tomatoes. Great cold the next day."
+ },
+ {
+  "id": "saucisses-mogettes",
+  "name": "Sausages with mogette beans",
+  "fr": "Saucisses aux mogettes",
+  "course": "main",
+  "protein": "pork",
+  "local": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 35,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "Mojette_bean_dish.jpg",
+   "h": "2/29",
+   "k": "29e284f46b"
+  },
+  "blurb": "Farmhouse food from Vendée and Charente. Cheap, filling, one pan.",
+  "history": "Mogettes are the white beans of Vendée and the Charentes, traditionally left to cook slowly by the fireplace. The Vendée ones have had protected IGP status since 2010.",
+  "ing": [
+   [
+    "sausage",
+    4,
+    "pc"
+   ],
+   [
+    "butter",
+    20,
+    "g"
+   ],
+   [
+    "onion",
+    1,
+    "pc",
+    "chopped"
+   ],
+   [
+    "carrot",
+    1,
+    "pc",
+    "in small cubes"
+   ],
+   [
+    "garlic",
+    2,
+    "pc",
+    "chopped"
+   ],
+   [
+    "mogettes",
+    800,
+    "g"
+   ],
+   [
+    "water",
+    200,
+    "ml"
+   ],
+   [
+    "stock_cube",
+    0.5,
+    "pc"
+   ],
+   [
+    "thyme",
+    2,
+    "g"
+   ],
+   [
+    "bay",
+    1,
+    "pc"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Melt {butter} in a wide pan on medium heat. Brown the sausages for 8 minutes, turning them. Set them aside.",
+    8
+   ],
+   [
+    "In the same fat, cook {onion} and {carrot} for 6 minutes. Add {garlic} for 1 minute.",
+    7
+   ],
+   [
+    "Add {mogettes}, {water}, the crumbled stock cube, thyme, bay and pepper."
+   ],
+   [
+    "Put the sausages back on top. Cover and simmer gently for 20 minutes.",
+    20
+   ],
+   [
+    "Check a sausage. It should be 72°C inside, with no pink. Take out the bay leaf and serve."
+   ]
+  ],
+  "tip": "Mash a few beans into the sauce for a creamier dish. The local way is with a slice of grilled bread rubbed with garlic. The photo shows the beans on their own."
+ },
+ {
+  "id": "dahl-corail",
+  "name": "Red lentil dahl",
+  "fr": "Dahl de lentilles corail",
+  "course": "main",
+  "protein": "pulses",
+  "veg": true,
+  "equip": [
+   "hob"
+  ],
+  "prep": 10,
+  "cook": 25,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "Tadka_Daal_(Indian_lentil_curry).jpg",
+   "h": "0/0f",
+   "k": "0f4259fb2b",
+   "w": 640
+  },
+  "blurb": "Costs next to nothing, freezes well, no meat needed.",
+  "ing": [
+   [
+    "sunflower_oil",
+    30,
+    "ml"
+   ],
+   [
+    "onion",
+    1,
+    "pc",
+    "chopped"
+   ],
+   [
+    "garlic",
+    3,
+    "pc",
+    "chopped"
+   ],
+   [
+    "ginger",
+    15,
+    "g"
+   ],
+   [
+    "curry",
+    8,
+    "g"
+   ],
+   [
+    "cumin",
+    3,
+    "g"
+   ],
+   [
+    "lentils",
+    250,
+    "g",
+    "rinsed"
+   ],
+   [
+    "tomatoes_tin",
+    400,
+    "g",
+    "1 tin"
+   ],
+   [
+    "coconut_milk",
+    400,
+    "ml",
+    "1 tin"
+   ],
+   [
+    "water",
+    400,
+    "ml"
+   ],
+   [
+    "salt",
+    5,
+    "g"
+   ],
+   [
+    "lemon_juice",
+    15,
+    "ml"
+   ],
+   [
+    "coriander",
+    10,
+    "g"
+   ],
+   [
+    "rice",
+    240,
+    "g",
+    "to serve"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat {sunflower_oil} in a big pan. Cook {onion} on medium for 5 minutes. Add {garlic} and {ginger} for 1 minute.",
+    6
+   ],
+   [
+    "Stir in {curry} and {cumin} for 30 seconds, until you can really smell them."
+   ],
+   [
+    "Add {lentils}, {tomatoes_tin}, {coconut_milk}, {water} and {salt}. Bring to a simmer."
+   ],
+   [
+    "Cook for 18 minutes and stir often, lentils love to stick. Add a splash of water if it gets too thick.",
+    18
+   ],
+   [
+    "Meanwhile cook {rice} following the pack, usually 10 to 12 minutes.",
+    11
+   ],
+   [
+    "Stir in {lemon_juice} and top with {coriander}."
+   ]
+  ],
+  "tip": "Leftovers thinned with stock in the blender make a great soup."
+ },
+ {
+  "id": "curry-poulet",
+  "name": "Easy chicken curry",
+  "fr": "Curry de poulet au lait de coco",
+  "course": "main",
+  "protein": "chicken",
+  "equip": [
+   "hob",
+   "blender"
+  ],
+  "prep": 15,
+  "cook": 35,
+  "rest": 0,
+  "serves": 4,
+  "img": {
+   "f": "Chicken_Curry_with_Rice.jpg",
+   "h": "b/b3",
+   "k": "b340b8cdad"
+  },
+  "blurb": "Blend the sauce base, let it bubble, done. Mild enough for anyone.",
+  "ing": [
+   [
+    "onion",
+    2,
+    "pc",
+    "in chunks"
+   ],
+   [
+    "garlic",
+    4,
+    "pc"
+   ],
+   [
+    "ginger",
+    20,
+    "g"
+   ],
+   [
+    "tomatoes_tin",
+    400,
+    "g",
+    "1 tin"
+   ],
+   [
+    "sunflower_oil",
+    30,
+    "ml"
+   ],
+   [
+    "curry",
+    12,
+    "g"
+   ],
+   [
+    "cumin",
+    3,
+    "g"
+   ],
+   [
+    "chicken_thigh",
+    600,
+    "g",
+    "in 3 cm pieces"
+   ],
+   [
+    "coconut_milk",
+    200,
+    "ml"
+   ],
+   [
+    "salt",
+    5,
+    "g"
+   ],
+   [
+    "rice",
+    280,
+    "g"
+   ],
+   [
+    "coriander",
+    10,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Blend {onion}, {garlic}, {ginger} and {tomatoes_tin} until smooth."
+   ],
+   [
+    "Heat {sunflower_oil} in a wide pan. Add {curry} and {cumin} and stir for 30 seconds."
+   ],
+   [
+    "Pour in the blended sauce, careful, it spits. Cook on medium for 12 minutes until it darkens and thickens.",
+    12
+   ],
+   [
+    "Add {chicken_thigh} and {salt}. Stir for 3 minutes, then add {coconut_milk}.",
+    3
+   ],
+   [
+    "Simmer for 15 minutes on low. Cut open the biggest piece, there should be no pink.",
+    15
+   ],
+   [
+    "Meanwhile cook {rice} following the pack.",
+    11
+   ],
+   [
+    "Top with {coriander} and serve."
+   ]
+  ],
+  "tip": "Thighs stay juicy. Breast works too, just cut the simmering to about 10 minutes."
+ },
+ {
+  "id": "magret-miel",
+  "name": "Duck breast with honey",
+  "fr": "Magret de canard au miel",
+  "course": "main",
+  "protein": "duck",
+  "equip": [
+   "hob",
+   "air fryer"
+  ],
+  "prep": 15,
+  "cook": 30,
+  "rest": 5,
+  "serves": 2,
+  "airfryer": {
+   "c": 190
+  },
+  "img": {
+   "f": "Magret_de_canard_02.jpg",
+   "h": "b/ba",
+   "k": "ba5fcb6b06"
+  },
+  "blurb": "Tastes like a €25 restaurant plate. The fat does all the work.",
+  "history": "Grilled duck breast as we know it is quite new. Chef André Daguin put it on his menu in Auch, Gascony, in 1959 and cooked it like a steak.",
+  "ing": [
+   [
+    "potato",
+    400,
+    "g",
+    "in 2 cm cubes"
+   ],
+   [
+    "garlic",
+    2,
+    "pc",
+    "chopped"
+   ],
+   [
+    "magret",
+    1,
+    "pc"
+   ],
+   [
+    "mushrooms",
+    150,
+    "g",
+    "sliced"
+   ],
+   [
+    "honey",
+    20,
+    "g"
+   ],
+   [
+    "vinegar",
+    15,
+    "ml"
+   ],
+   [
+    "parsley",
+    5,
+    "g"
+   ],
+   [
+    "salt",
+    3,
+    "g"
+   ],
+   [
+    "pepper",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Score the duck skin in a criss-cross. Cut through the fat but not into the meat. Season both sides."
+   ],
+   [
+    "Put the duck skin side down in a cold, dry pan. Turn the heat to medium and leave it for 10 to 12 minutes. Pour off the fat into a bowl as it melts.",
+    11
+   ],
+   [
+    "Toss {potato} with a spoonful of that duck fat and a pinch of salt. Air fry at 190°C for 20 minutes, shaking twice.",
+    20
+   ],
+   [
+    "Flip the duck and cook the meat side for 3 to 4 minutes for pink. Go to 6 or 7 minutes if you want it cooked through.",
+    4
+   ],
+   [
+    "Rest it on a board for 5 minutes. Fry {mushrooms} and {garlic} in the same pan meanwhile.",
+    5
+   ],
+   [
+    "Take the mushrooms out. Add {honey} and {vinegar} and let it bubble for 1 minute into a glaze.",
+    1
+   ],
+   [
+    "Slice the duck, pour the glaze over and scatter with {parsley}."
+   ]
+  ],
+  "tip": "Keep the leftover fat in a jar in the fridge. It makes the best roast potatoes of your life. Real calories are lower than shown, as a lot of the fat ends up in that jar."
+ },
+ {
+  "id": "mousse-chocolat",
+  "name": "Chocolate mousse",
+  "fr": "Mousse au chocolat",
+  "course": "dessert",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "electric whisk",
+   "hob"
+  ],
+  "prep": 20,
+  "cook": 5,
+  "rest": 240,
+  "serves": 5,
+  "img": {
+   "f": "Chocolate_coffee_mousse.jpg",
+   "h": "c/cb",
+   "k": "cb4bcd9648"
+  },
+  "blurb": "Three ingredients and a pinch of salt. Air does the rest.",
+  "history": "Chocolate mousse shows up in French cookbooks in the mid 1700s. Most families have their own version and argue about it.",
+  "ing": [
+   [
+    "chocolate",
+    200,
+    "g",
+    "broken up"
+   ],
+   [
+    "egg",
+    5,
+    "pc",
+    "very fresh, separated"
+   ],
+   [
+    "sugar",
+    20,
+    "g"
+   ],
+   [
+    "salt",
+    0.5,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Melt {chocolate} in a bowl over a pan of barely simmering water. Take it off the heat and let it cool for 5 minutes.",
+    5
+   ],
+   [
+    "Separate the eggs. Not a speck of yolk in the whites or they won't whip."
+   ],
+   [
+    "Add the salt to the whites. Whisk with the electric whisk until soft peaks, then add {sugar} and whisk for 1 more minute until firm and shiny."
+   ],
+   [
+    "Stir the yolks into the chocolate quickly."
+   ],
+   [
+    "Beat in a third of the whites to loosen it. Fold in the rest gently with a spatula, cutting down and turning over."
+   ],
+   [
+    "Spoon into glasses and chill for at least 4 hours.",
+    240
+   ]
+  ],
+  "tip": "The eggs are raw, so buy « œufs extra-frais », eat it within 24 hours, and give it a miss if you're pregnant or feeding small children."
+ },
+ {
+  "id": "clafoutis",
+  "batch": true,
+  "name": "Cherry clafoutis",
+  "fr": "Clafoutis aux cerises",
+  "course": "dessert",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "oven",
+   "blender"
+  ],
+  "prep": 10,
+  "cook": 40,
+  "rest": 15,
+  "serves": 6,
+  "oven": {
+   "c": 170,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Millats.jpg",
+   "h": "2/2c",
+   "k": "2cb3082f4f"
+  },
+  "blurb": "Pancake batter poured over cherries. Easiest French dessert there is.",
+  "history": "From the Limousin. The name comes from an Occitan word for to fill. Purists leave the stones in because they add an almond taste.",
+  "ing": [
+   [
+    "cherries",
+    500,
+    "g"
+   ],
+   [
+    "butter",
+    20,
+    "g",
+    "for the dish"
+   ],
+   [
+    "egg",
+    3,
+    "pc"
+   ],
+   [
+    "sugar",
+    100,
+    "g"
+   ],
+   [
+    "vanilla_sugar",
+    7.5,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "flour",
+    80,
+    "g"
+   ],
+   [
+    "milk",
+    250,
+    "ml"
+   ],
+   [
+    "cream",
+    100,
+    "ml"
+   ],
+   [
+    "salt",
+    1,
+    "g"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 170°C fan. Butter a 26 cm dish well and sprinkle it with a spoonful of the sugar."
+   ],
+   [
+    "If the cherries are frozen, thaw them and drain them well. Spread them in the dish."
+   ],
+   [
+    "Blend the eggs, the rest of the sugar, {vanilla_sugar}, {flour}, {milk}, {cream} and the salt for 20 seconds."
+   ],
+   [
+    "Pour the batter over the cherries."
+   ],
+   [
+    "Bake for 40 minutes until golden and just set in the middle.",
+    40
+   ],
+   [
+    "Cool for 15 minutes. It sinks a bit, that's normal. Eat it warm.",
+    15
+   ]
+  ],
+  "tip": "Works with apricots, plums or pears. Then you're supposed to call it a flognarde, not that anyone will arrest you."
+ },
+ {
+  "id": "gateau-yaourt",
+  "batch": true,
+  "name": "Yogurt cake",
+  "fr": "Gâteau au yaourt",
+  "course": "dessert",
+  "protein": "egg",
+  "veg": true,
+  "equip": [
+   "oven"
+  ],
+  "prep": 10,
+  "cook": 35,
+  "rest": 10,
+  "serves": 8,
+  "oven": {
+   "c": 170,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Recette_du_Gâteau_au_Yaourt_15.jpg",
+   "h": "f/f8",
+   "k": "f82ca891fa"
+  },
+  "blurb": "The perfect first cake. You don't even need scales, the yogurt pot is the measure.",
+  "history": "This is the first cake most French kids ever bake, often at nursery school, because everything is measured with the empty yogurt pot.",
+  "ing": [
+   [
+    "yogurt",
+    125,
+    "g",
+    "1 pot"
+   ],
+   [
+    "sugar",
+    180,
+    "g",
+    "about 2 pots"
+   ],
+   [
+    "egg",
+    3,
+    "pc"
+   ],
+   [
+    "flour",
+    220,
+    "g",
+    "about 3 pots"
+   ],
+   [
+    "baking_powder",
+    11,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "vanilla_sugar",
+    7.5,
+    "g",
+    "1 sachet"
+   ],
+   [
+    "salt",
+    1,
+    "g"
+   ],
+   [
+    "sunflower_oil",
+    100,
+    "ml",
+    "just under 1 pot"
+   ]
+  ],
+  "steps": [
+   [
+    "Heat the oven to 170°C fan. Grease a 22 cm round tin."
+   ],
+   [
+    "Whisk {yogurt}, {sugar} and {vanilla_sugar}. Add the eggs one at a time."
+   ],
+   [
+    "Stir in {flour}, {baking_powder} and the salt until just smooth."
+   ],
+   [
+    "Stir in {sunflower_oil} until the batter is shiny."
+   ],
+   [
+    "Pour into the tin and bake for 35 minutes. A knife in the middle should come out clean.",
+    35
+   ],
+   [
+    "Cool for 10 minutes, then turn it out.",
+    10
+   ]
+  ],
+  "tip": "Throw in lemon zest, chocolate chips or apple chunks. It can take it."
+ },
+ {
+  "id": "galette-charentaise",
+  "batch": true,
+  "name": "Charente butter galette",
+  "fr": "Galette charentaise",
+  "course": "dessert",
+  "protein": "none",
+  "veg": true,
+  "local": true,
+  "equip": [
+   "oven"
+  ],
+  "prep": 15,
+  "cook": 25,
+  "rest": 30,
+  "serves": 8,
+  "oven": {
+   "c": 170,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Galette_charentaise_faite_maison.jpg",
+   "h": "d/d7",
+   "k": "d7bc3bb3cd"
+  },
+  "blurb": "A big buttery biscuit you break with your hands. Local butter, local cognac.",
+  "history": "It's said to have been born in 1848 in Beurlay, between Rochefort and Saintes, where a baker added candied angelica to a plain butter galette.",
+  "ing": [
+   [
+    "butter_salted",
+    125,
+    "g",
+    "soft"
+   ],
+   [
+    "sugar",
+    150,
+    "g"
+   ],
+   [
+    "egg",
+    2,
+    "pc"
+   ],
+   [
+    "cognac",
+    15,
+    "ml"
+   ],
+   [
+    "flour",
+    300,
+    "g"
+   ],
+   [
+    "baking_powder",
+    5,
+    "g",
+    "half a sachet"
+   ],
+   [
+    "milk",
+    15,
+    "ml",
+    "to glaze"
+   ]
+  ],
+  "steps": [
+   [
+    "Beat {butter_salted} with {sugar} until creamy. Beat in the eggs and {cognac}."
+   ],
+   [
+    "Add {flour} and {baking_powder}. Bring it together with your hands, but don't knead it."
+   ],
+   [
+    "Wrap and chill for 30 minutes so it's easier to handle.",
+    30
+   ],
+   [
+    "Heat the oven to 170°C fan. Press the dough into a round about 1.5 cm thick on baking paper."
+   ],
+   [
+    "Brush with {milk} and draw a criss-cross on top with a fork."
+   ],
+   [
+    "Bake for 25 minutes until golden with darker edges.",
+    25
+   ],
+   [
+    "Cool completely, it firms up as it cools. Put it in the middle of the table and break bits off."
+   ]
+  ],
+  "tip": "For the real thing, add 50 g of chopped « angélique confite ». Ask at the Marché central or in a good pâtisserie. Serve with a glass of Pineau."
+ },
+ {
+  "id": "tarte-tatin",
+  "batch": true,
+  "name": "Tarte Tatin",
+  "fr": "Tarte Tatin",
+  "course": "dessert",
+  "protein": "none",
+  "veg": true,
+  "equip": [
+   "hob",
+   "oven"
+  ],
+  "prep": 25,
+  "cook": 60,
+  "rest": 10,
+  "serves": 8,
+  "oven": {
+   "c": 180,
+   "mode": "fan"
+  },
+  "img": {
+   "f": "Franse_tarte_tatin.jpg",
+   "h": "1/16",
+   "k": "16cad781b6"
+  },
+  "blurb": "Upside-down caramel apple tart. The flip is scary for two seconds, then you're a hero.",
+  "history": "Named after the Tatin sisters, who ran a hotel in Lamotte-Beuvron in the 1880s. The story goes that one of them burned the apples and saved it by putting the pastry on top.",
+  "ing": [
+   [
+    "apple",
+    8,
+    "pc",
+    "peeled, cored, halved"
+   ],
+   [
+    "sugar",
+    120,
+    "g"
+   ],
+   [
+    "butter_salted",
+    80,
+    "g",
+    "in cubes"
+   ],
+   [
+    "puff_pastry",
+    1,
+    "pc"
+   ],
+   [
+    "creme",
+    160,
+    "g",
+    "to serve"
+   ]
+  ],
+  "steps": [
+   [
+    "Use a 24 to 26 cm pan that can go in the oven. Spread {sugar} in it and melt on medium heat without stirring until it turns amber, about 8 minutes.",
+    8
+   ],
+   [
+    "Take it off the heat and stir in {butter_salted}, careful, it spits. You've just made caramel au beurre salé."
+   ],
+   [
+    "Pack the apple halves in tightly, standing on their sides. They shrink, so squeeze them in."
+   ],
+   [
+    "Cook on medium-low heat for 20 minutes, until the apples are soft on the outside and sitting in dark caramel.",
+    20
+   ],
+   [
+    "Heat the oven to 180°C fan. Lay the pastry on top and tuck the edges down inside the pan. Prick it a few times."
+   ],
+   [
+    "Bake for 30 minutes until the pastry is deep golden.",
+    30
+   ],
+   [
+    "Rest for 10 minutes. Put a big plate on top, hold tight with oven gloves and flip in one go.",
+    10
+   ],
+   [
+    "Serve warm with {creme}."
+   ]
+  ],
+  "tip": "Hot caramel burns badly. Keep kids and bare arms well away for the flip."
+ }
+]

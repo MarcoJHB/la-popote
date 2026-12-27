@@ -1,0 +1,41 @@
+# La Popote
+
+My home cooking site: 32 beginner recipes with ingredients you can find in La Rochelle. Plain HTML, CSS and JavaScript. No build step, no accounts, no tracking.
+
+## Put it online (GitHub Pages)
+
+1. Create an empty **public** repo and push these files to the `main` branch.
+2. In the repo go to **Settings, Pages** and set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab and wait for "Photos and deploy" to finish. If it ran before step 2, press **Re-run**. The first run takes a few minutes because it copies all the photos into `img/`.
+4. The site is at `https://<you>.github.io/<repo>/`. On your phone, use "Add to Home Screen" and it opens like an app, even offline.
+
+## Run it on your own computer
+
+    python3 -m http.server 8000
+
+Then open http://localhost:8000. Double-clicking `index.html` won't work, browsers block that.
+
+## Where your stuff is saved
+
+Favourites, ticks, ratings, your photos, your own recipes and the shopping list stay in the browser on that device. Use **Settings, Download backup** to move them to another device.
+
+## Adding recipes
+
+- **In the app:** Add tab. Copy the instructions, give them to Claude with a link, photo or text, paste the code back.
+- **For good, on every device:** add the recipe to `tools/recipes.src.json` (new ingredients go in `tools/ingredients.src.json`, nutrition codes in `tools/ciqual.json`), run `python3 tools/build.py`, then push. It stops with an error if anything doesn't add up.
+
+Recipe format in `recipes.src.json`:
+
+- `ing`: `[ingredient id, quantity, "g" | "ml" | "pc", "note"]`
+- `steps`: `["text", minutes]`. `{butter}` in the text becomes "50 g unsalted butter" and follows the servings and units.
+- `img`: a Wikimedia Commons file name. Its width goes in `W` in `build.py` if it's narrower than 960 px.
+- `batch`: `true` for things made whole (cakes, quiche, dips). They ignore the "how many of you" setting.
+- `history`: one short true sentence, French dishes only.
+
+Checks: `node tools/test-core.mjs`
+
+## Sources
+
+- Nutrition: Anses, Ciqual table 2025, per 100 g of raw ingredient. Baking powder salt is my estimate, Ciqual has no figure.
+- Photos: Wikimedia Commons. Author and licence are linked under each photo and listed in Settings.
+- Fonts: Gabarito and Figtree (SIL Open Font License). Icons: Lucide (ISC). PDF: jsPDF (MIT).

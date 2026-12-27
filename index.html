@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La Popote</title>
+<meta name="description" content="Home cooking with what you find in La Rochelle">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffc629">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top" id="top">
+  <a class="brand" href="#home" aria-label="La Popote, home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 14h22v7a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6z"/><path class="ln" d="M2.5 16.5H5m22 0h2.5M12 10c-1.6-1.6 1.6-2.8 0-5m4 5c-1.6-1.6 1.6-2.8 0-5m4 5c-1.6-1.6 1.6-2.8 0-5"/></svg><b>La Popote</b></a>
+  <nav class="tabs" id="tabs" aria-label="Main">
+    <a href="#home" data-tab="home"><svg class="i"><use href="icons/sprite.svg#i-house"/></svg><span>Recipes</span></a>
+    <a href="#saved" data-tab="saved"><svg class="i"><use href="icons/sprite.svg#i-heart"/></svg><span>Saved</span></a>
+    <a href="#list" data-tab="list"><svg class="i"><use href="icons/sprite.svg#i-shopping-basket"/></svg><span>Shopping</span><em id="listn" hidden></em></a>
+    <a href="#add" data-tab="add"><svg class="i"><use href="icons/sprite.svg#i-plus"/></svg><span>Add</span></a>
+  </nav>
+  <button class="ib" data-act="settings" aria-label="Settings and backup"><svg class="i"><use href="icons/sprite.svg#i-settings"/></svg></button>
+</header>
+<main id="view" tabindex="-1"><p class="boot">Warming up the kitchen…</p></main>
+<div id="timers" class="timers" aria-live="off"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="sheet" class="sheet"><div id="sheetbody"></div></dialog>
+<noscript><p class="boot">This site needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

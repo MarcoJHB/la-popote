@@ -1,0 +1,1818 @@
+{
+ "water": {
+  "en": "water",
+  "fr": "l'eau",
+  "where": "tap",
+  "d": 1,
+  "n": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "butter": {
+  "en": "unsalted butter",
+  "fr": "le beurre doux",
+  "where": "fridge",
+  "d": 0.95,
+  "tip": "Look for « Beurre Charentes-Poitou AOP », the local butter. « Doux » means unsalted.",
+  "img": {
+   "f": "Švédský_koláč_naruby_904_(cropped).JPG",
+   "h": "d/d3",
+   "k": "d3490b2996"
+  },
+  "n": [
+   753.0,
+   0.64,
+   0.71,
+   83.0,
+   0.0,
+   0.035
+  ]
+ },
+ "butter_salted": {
+  "en": "lightly salted butter",
+  "fr": "le beurre demi-sel",
+  "where": "fridge",
+  "d": 0.95,
+  "tip": "« Demi-sel » is lightly salted. The Charentes-Poitou AOP one is made around here.",
+  "img": {
+   "f": "Švédský_koláč_naruby_904_(cropped).JPG",
+   "h": "d/d3",
+   "k": "d3490b2996"
+  },
+  "n": [
+   725.0,
+   0.75,
+   0.5,
+   80.0,
+   0.0,
+   1.9
+  ]
+ },
+ "milk": {
+  "en": "semi-skimmed milk",
+  "fr": "le lait demi-écrémé",
+  "where": "fridge",
+  "d": 1.03,
+  "tip": "Blue cap or label. Red is whole milk (entier), green is skimmed (écrémé).",
+  "img": {
+   "f": "Glass_of_Milk_(33657535532).jpg",
+   "h": "a/a5",
+   "k": "a59159c08a"
+  },
+  "n": [
+   47.7,
+   3.48,
+   5.0,
+   1.56,
+   0.0,
+   0.088
+  ]
+ },
+ "creme": {
+  "en": "thick crème fraîche",
+  "fr": "la crème fraîche épaisse",
+  "where": "fridge",
+  "d": 1.0,
+  "tip": "Pick « entière, 30% MG ». The light version splits when it gets hot.",
+  "img": {
+   "f": "Crème_d'Isigny_2.JPG",
+   "h": "a/a9",
+   "k": "a950cb9f56"
+  },
+  "n": [
+   285.0,
+   2.32,
+   1.38,
+   29.9,
+   0,
+   0.065
+  ]
+ },
+ "cream": {
+  "en": "single cream (pouring)",
+  "fr": "la crème liquide entière",
+  "where": "fridge",
+  "d": 1.0,
+  "tip": "« Fluide » or « liquide », 30% MG.",
+  "img": {
+   "f": "Ekabe,_crème_liquide_30%_(101).jpg",
+   "h": "d/df",
+   "k": "dfdc7f9552"
+  },
+  "n": [
+   293.0,
+   2.2,
+   3.69,
+   30.0,
+   0.0,
+   0.068
+  ]
+ },
+ "egg": {
+  "en": "egg",
+  "fr": "les œufs",
+  "where": "aisle",
+  "pl": "eggs",
+  "pc": 55,
+  "tip": "Not kept in the fridge section. The first digit stamped on the shell is the farming method, and 0 or 1 is organic or free range.",
+  "img": {
+   "f": "Eierdoos.jpg",
+   "h": "7/7c",
+   "k": "7cb75c0166"
+  },
+  "n": [
+   140.0,
+   12.8,
+   0.06,
+   9.83,
+   0.0,
+   0.31
+  ]
+ },
+ "comte": {
+  "en": "Comté cheese",
+  "fr": "le comté",
+  "where": "cheese",
+  "d": 0.4,
+  "tip": "Buy a block and grate it in the food processor. Emmental râpé is the cheaper swap.",
+  "img": {
+   "f": "Comte_AOP.jpg",
+   "h": "2/2a",
+   "k": "2adf516d9e"
+  },
+  "n": [
+   413.0,
+   27.8,
+   0,
+   33.8,
+   0.0,
+   0.84
+  ]
+ },
+ "camembert": {
+  "en": "Camembert",
+  "fr": "le camembert",
+  "where": "cheese",
+  "pl": "Camemberts",
+  "pc": 250,
+  "tip": "Press the middle. Slightly soft means it's ready.",
+  "img": {
+   "f": "Camembert_de_Normandie_(AOP)_11.jpg",
+   "h": "d/dd",
+   "k": "ddd5e407a7"
+  },
+  "n": [
+   280.0,
+   19.5,
+   0,
+   22.5,
+   0.0,
+   1.45
+  ]
+ },
+ "crottin": {
+  "en": "small round goat cheese",
+  "fr": "le crottin de chèvre",
+  "where": "cheese",
+  "pl": "small round goat cheeses",
+  "pc": 60,
+  "tip": "For a local one ask for « Chabichou du Poitou » and slice it thick.",
+  "img": {
+   "f": "Crottin_02.jpg",
+   "h": "9/9e",
+   "k": "9e0c4f67c7"
+  },
+  "n": [
+   344.0,
+   22.4,
+   1.0,
+   28.0,
+   0.0,
+   1.17
+  ]
+ },
+ "yogurt": {
+  "en": "plain yogurt",
+  "fr": "le yaourt nature",
+  "where": "fridge",
+  "d": 1.03,
+  "tip": "A standard French pot is 125 g.",
+  "img": {
+   "f": "Joghurt.jpg",
+   "h": "b/b8",
+   "k": "b81049cc41"
+  },
+  "n": [
+   50.1,
+   3.83,
+   4.26,
+   1.68,
+   0,
+   0.1
+  ]
+ },
+ "flour": {
+  "en": "plain flour",
+  "fr": "la farine de blé T55",
+  "where": "aisle",
+  "d": 0.55,
+  "tip": "T45 is the finest and best for cakes, T55 does everything.",
+  "img": {
+   "f": "All-Purpose_Flour_(4107895947).jpg",
+   "h": "6/64",
+   "k": "64f442c49e"
+  },
+  "n": [
+   350.0,
+   9.03,
+   73.7,
+   1.0,
+   3.2,
+   0
+  ]
+ },
+ "sugar": {
+  "en": "caster sugar",
+  "fr": "le sucre en poudre",
+  "where": "aisle",
+  "d": 0.85,
+  "tip": "Watch out, « sucre en poudre » is caster sugar. Icing sugar is « sucre glace ».",
+  "img": {
+   "f": "Bowl_of_white_sugar_without_background.jpg",
+   "h": "6/65",
+   "k": "6589e1202f"
+  },
+  "n": [
+   399.0,
+   0.0,
+   99.7,
+   0.0,
+   0.0,
+   0.0054
+  ]
+ },
+ "vanilla_sugar": {
+  "en": "vanilla sugar",
+  "fr": "le sucre vanillé",
+  "where": "aisle",
+  "d": 0.85,
+  "tip": "Sold in little 7.5 g sachets in the baking aisle.",
+  "img": {
+   "f": "Vanillezucker.jpg",
+   "h": "0/07",
+   "k": "075c5065f9",
+   "w": 700
+  },
+  "n": [
+   397.0,
+   0.1,
+   98.6,
+   0.33,
+   0.37,
+   0.0075
+  ]
+ },
+ "salt": {
+  "en": "fine sea salt",
+  "fr": "le sel fin",
+  "where": "aisle",
+  "d": 1.2,
+  "tip": "Keep « fleur de sel de l'île de Ré » for finishing, it's the local pride. Use cheap fine salt for cooking.",
+  "note": "The photo shows bags of fleur de sel.",
+  "img": {
+   "f": "Fleur_de_Sel_de_Guérande_2026.jpg",
+   "h": "8/80",
+   "k": "80591faa4d"
+  },
+  "n": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   97.8
+  ]
+ },
+ "pepper": {
+  "en": "black pepper",
+  "fr": "le poivre noir",
+  "where": "aisle",
+  "d": 0.5,
+  "tip": "Buy « en grains » and grind it fresh.",
+  "img": {
+   "f": "Black_Peppercorns.jpg",
+   "h": "c/c8",
+   "k": "c807629fcb"
+  },
+  "n": [
+   331.0,
+   13.3,
+   39.9,
+   7.5,
+   25.3,
+   0.036
+  ]
+ },
+ "baking_powder": {
+  "en": "baking powder",
+  "fr": "la levure chimique",
+  "where": "aisle",
+  "d": 0.9,
+  "tip": "Pink or white 11 g sachets. Not « levure de boulanger », that's for bread.",
+  "note": "The photo is a US tin. In France it comes in sachets.",
+  "img": {
+   "f": "BakingPowder.jpg",
+   "h": "2/2d",
+   "k": "2d415d04d6"
+  },
+  "n": [
+   108.0,
+   0.1,
+   26.9,
+   0.0,
+   0.2,
+   26
+  ]
+ },
+ "chocolate": {
+  "en": "dark chocolate",
+  "fr": "le chocolat noir pâtissier",
+  "where": "aisle",
+  "tip": "A 200 g « chocolat dessert » bar, around 52 to 64% cocoa.",
+  "img": {
+   "f": "Green_and_Black's_dark_chocolate_bar_2.jpg",
+   "h": "c/cd",
+   "k": "cd4b908d3c"
+  },
+  "n": [
+   546.0,
+   6.39,
+   51.4,
+   33.1,
+   8.76,
+   0.015
+  ]
+ },
+ "honey": {
+  "en": "honey",
+  "fr": "le miel",
+  "where": "market",
+  "d": 1.42,
+  "tip": "« Miel liquide » is runny, « miel crémeux » is set. Market honey is often from around here.",
+  "img": {
+   "f": "Runny_hunny.jpg",
+   "h": "c/cc",
+   "k": "cc4aa89a76"
+  },
+  "n": [
+   331.0,
+   0.65,
+   82.1,
+   0.0,
+   0.0,
+   0.01
+  ]
+ },
+ "oats": {
+  "en": "rolled oats",
+  "fr": "les flocons d'avoine",
+  "where": "aisle",
+  "d": 0.4,
+  "tip": "Pick « gros flocons » for crunch.",
+  "img": {
+   "f": "Rolled_oats.jpg",
+   "h": "9/97",
+   "k": "97a578630c",
+   "w": 695
+  },
+  "n": [
+   369.0,
+   10.6,
+   57.7,
+   7.82,
+   11.2,
+   0.011
+  ]
+ },
+ "almonds": {
+  "en": "whole almonds",
+  "fr": "les amandes",
+  "where": "aisle",
+  "d": 0.6,
+  "tip": "Cheapest in the baking aisle or loose (en vrac).",
+  "img": {
+   "f": "Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+   "h": "3/37",
+   "k": "3716ea4cdf"
+  },
+  "n": [
+   615.0,
+   18.8,
+   9.51,
+   51.3,
+   12.5,
+   0
+  ]
+ },
+ "walnuts": {
+  "en": "walnut halves",
+  "fr": "les cerneaux de noix",
+  "where": "aisle",
+  "d": 0.45,
+  "tip": "« Cerneaux » means already shelled.",
+  "img": {
+   "f": "Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+   "h": "b/b2",
+   "k": "b25f0513e0"
+  },
+  "n": [
+   709.0,
+   13.3,
+   6.88,
+   67.3,
+   6.7,
+   0
+  ]
+ },
+ "raisins": {
+  "en": "raisins",
+  "fr": "les raisins secs",
+  "where": "aisle",
+  "d": 0.65,
+  "tip": "« Raisin » is grape in French, so you need the « secs » part.",
+  "img": {
+   "f": "Raisins_01.jpg",
+   "h": "7/7d",
+   "k": "7d00d97b91"
+  },
+  "n": [
+   322.0,
+   3.0,
+   73.2,
+   0.9,
+   4.2,
+   0.013
+  ]
+ },
+ "olive_oil": {
+  "en": "olive oil",
+  "fr": "l'huile d'olive",
+  "where": "aisle",
+  "d": 0.92,
+  "tip": "« Vierge extra » is the good one.",
+  "img": {
+   "f": "Oliven_V1.jpg",
+   "h": "0/0e",
+   "k": "0ec8d79d4d"
+  },
+  "n": [
+   899.0,
+   0.25,
+   0,
+   99.9,
+   0.0,
+   0
+  ]
+ },
+ "sunflower_oil": {
+  "en": "sunflower oil",
+  "fr": "l'huile de tournesol",
+  "where": "aisle",
+  "d": 0.92,
+  "tip": "Neutral taste, good for frying and cakes.",
+  "img": {
+   "f": "Bottle_1_liter_Sunflower_refined_oil.jpg",
+   "h": "3/33",
+   "k": "338dfed41e"
+  },
+  "n": [
+   900.0,
+   0.25,
+   0,
+   100.0,
+   0.0,
+   0.025
+  ]
+ },
+ "mustard": {
+  "en": "Dijon mustard",
+  "fr": "la moutarde de Dijon",
+  "where": "aisle",
+  "d": 1.05,
+  "tip": "French Dijon is hotter than the export version. Start small.",
+  "img": {
+   "f": "Dijon_mustard_on_a_spoon_-_20051218.jpg",
+   "h": "3/3c",
+   "k": "3c58f7b5df"
+  },
+  "n": [
+   151.0,
+   6.92,
+   4.33,
+   11.2,
+   0,
+   6.3
+  ]
+ },
+ "mayo": {
+  "en": "mayonnaise",
+  "fr": "la mayonnaise",
+  "where": "aisle",
+  "d": 0.95,
+  "tip": "The fridge section has fresher ones than the shelf.",
+  "img": {
+   "f": "Mayonnaise_(1).jpg",
+   "h": "6/60",
+   "k": "6026396a9c"
+  },
+  "n": [
+   692.0,
+   1.33,
+   3.41,
+   74.5,
+   0.26,
+   1.4
+  ]
+ },
+ "vinegar": {
+  "en": "red wine vinegar",
+  "fr": "le vinaigre de vin rouge",
+  "where": "aisle",
+  "d": 1.0,
+  "tip": "Cider vinegar (vinaigre de cidre) works too.",
+  "img": {
+   "f": "Eguilles_20110828_14.jpg",
+   "h": "c/c3",
+   "k": "c3a97909e2"
+  },
+  "n": [
+   20.6,
+   0.25,
+   0,
+   0.0,
+   0.0,
+   0.013
+  ]
+ },
+ "red_wine": {
+  "en": "red wine",
+  "fr": "le vin rouge",
+  "where": "drinks",
+  "d": 0.99,
+  "tip": "Something around €5 that you'd happily drink. A Pinot Noir or Côtes-du-Rhône is spot on.",
+  "img": {
+   "f": "Red_Wine_Glass.jpg",
+   "h": "c/c0",
+   "k": "c031cd702d",
+   "w": 428
+  },
+  "n": [
+   75.7,
+   0.16,
+   0.0,
+   0,
+   0,
+   0
+  ]
+ },
+ "white_wine": {
+  "en": "dry white wine",
+  "fr": "le vin blanc sec",
+  "where": "drinks",
+  "d": 0.99,
+  "tip": "Try a « vin de pays charentais » blanc. « Sec » means dry.",
+  "img": {
+   "f": "White_Wine_Glas.jpg",
+   "h": "7/71",
+   "k": "7148969177",
+   "w": 401
+  },
+  "n": [
+   55.3,
+   0.25,
+   0.17,
+   0.0,
+   0.0,
+   0.0063
+  ]
+ },
+ "cognac": {
+  "en": "cognac",
+  "fr": "le cognac",
+  "where": "drinks",
+  "d": 0.95,
+  "tip": "Made next door. A 20 cl « flasque » is plenty for cooking.",
+  "img": {
+   "f": "Cognac_glass.jpg",
+   "h": "9/9a",
+   "k": "9adf370e50"
+  },
+  "n": [
+   222.0,
+   0.0,
+   0.76,
+   0.0,
+   0.0,
+   0.0019
+  ]
+ },
+ "stock_cube": {
+  "en": "vegetable stock cube",
+  "fr": "le bouillon cube de légumes",
+  "where": "aisle",
+  "pl": "vegetable stock cubes",
+  "pc": 10,
+  "tip": "One cube makes 500 ml of stock.",
+  "img": {
+   "f": "Brühwürfel-1.jpg",
+   "h": "f/f5",
+   "k": "f5aaa9cb6e"
+  },
+  "n": [
+   287.0,
+   9.66,
+   26.0,
+   16.0,
+   0,
+   47.7
+  ]
+ },
+ "stock_beef": {
+  "en": "beef stock cube",
+  "fr": "le bouillon cube de bœuf",
+  "where": "aisle",
+  "pl": "beef stock cubes",
+  "pc": 10,
+  "tip": "One cube makes 500 ml of stock.",
+  "img": {
+   "f": "Brühwürfel-1.jpg",
+   "h": "f/f5",
+   "k": "f5aaa9cb6e"
+  },
+  "n": [
+   232.0,
+   10.2,
+   18.0,
+   13.3,
+   0.0,
+   33.0
+  ]
+ },
+ "tomato_paste": {
+  "en": "tomato purée",
+  "fr": "le concentré de tomates",
+  "where": "aisle",
+  "d": 1.1,
+  "tip": "Little tins or a tube. The tube keeps for weeks in the fridge.",
+  "img": {
+   "f": "Tomato_paste_on_spoon.jpg",
+   "h": "e/e8",
+   "k": "e89d5dec13"
+  },
+  "n": [
+   99.2,
+   4.4,
+   17.1,
+   0.53,
+   4.2,
+   0.27
+  ]
+ },
+ "tomatoes_tin": {
+  "en": "chopped tinned tomatoes",
+  "fr": "les tomates concassées",
+  "where": "aisle",
+  "d": 1.0,
+  "tip": "Also sold as « pulpe de tomates ». A normal tin is 400 g.",
+  "note": "The photo shows home-made jars. In the shop it's a tin.",
+  "img": {
+   "f": "Canned_tomatoes.jpg",
+   "h": "b/b7",
+   "k": "b7aa0f78a5",
+   "w": 720
+  },
+  "n": [
+   22.6,
+   1.2,
+   3.63,
+   0,
+   1.8,
+   0.068
+  ]
+ },
+ "chickpeas": {
+  "en": "tinned chickpeas (drained)",
+  "fr": "les pois chiches",
+  "where": "aisle",
+  "tip": "A 400 g tin gives about 265 g once drained (égoutté).",
+  "img": {
+   "f": "Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+   "h": "d/d9",
+   "k": "d9ddde6559"
+  },
+  "n": [
+   122.0,
+   6.74,
+   15.0,
+   2.68,
+   5.45,
+   0.54
+  ]
+ },
+ "lentils": {
+  "en": "split red lentils",
+  "fr": "les lentilles corail",
+  "where": "aisle",
+  "d": 0.85,
+  "tip": "« Corail » lentils cook in 15 minutes with no soaking.",
+  "img": {
+   "f": "Red_lentils_-_jules_(cropped).jpg",
+   "h": "a/a6",
+   "k": "a675e95e72"
+  },
+  "n": [
+   328.0,
+   27.7,
+   44.9,
+   0.8,
+   15.4,
+   0
+  ]
+ },
+ "mogettes": {
+  "en": "cooked mogette beans (drained)",
+  "fr": "les mogettes de Vendée",
+  "where": "aisle",
+  "tip": "The local white bean. Sold ready cooked in jars (« cuisinées au naturel »). Any tinned haricots blancs will do.",
+  "img": {
+   "f": "Mogettes_de_Vendée.jpg",
+   "h": "8/88",
+   "k": "88b6e5a71e"
+  },
+  "n": [
+   85.5,
+   5.88,
+   10.9,
+   0.5,
+   7.0,
+   0.69
+  ]
+ },
+ "anchovies": {
+  "en": "anchovy fillets in oil",
+  "fr": "les filets d'anchois à l'huile",
+  "where": "fridge",
+  "tip": "Usually chilled, next to the smoked fish.",
+  "img": {
+   "f": "Filetti_di_Alici.jpg",
+   "h": "a/a5",
+   "k": "a5d8dc611e"
+  },
+  "n": [
+   199.0,
+   24.9,
+   0.0,
+   11.0,
+   0.0,
+   14.4
+  ]
+ },
+ "olives": {
+  "en": "pitted black olives",
+  "fr": "les olives noires dénoyautées",
+  "where": "market",
+  "tip": "« Dénoyautées » means pitted. The market olive stall beats the jar.",
+  "img": {
+   "f": "Olives_noires_grecques.jpg",
+   "h": "6/62",
+   "k": "62abefae4f"
+  },
+  "n": [
+   182.0,
+   1.41,
+   0.26,
+   18.0,
+   6.46,
+   2.09
+  ]
+ },
+ "capers": {
+  "en": "capers",
+  "fr": "les câpres",
+  "where": "aisle",
+  "d": 0.6,
+  "tip": "Near the gherkins. Rinse them if they're in salt.",
+  "img": {
+   "f": "Pickled_capers.jpg",
+   "h": "5/51",
+   "k": "51652d7b18"
+  },
+  "n": [
+   37.7,
+   2.18,
+   3.5,
+   0.86,
+   3.6,
+   4.06
+  ]
+ },
+ "rice": {
+  "en": "basmati rice",
+  "fr": "le riz basmati",
+  "where": "aisle",
+  "d": 0.85,
+  "tip": "Allow 60 to 75 g dry per person.",
+  "img": {
+   "f": "Raw_Basmati_Rice.jpg",
+   "h": "1/19",
+   "k": "192a53711d"
+  },
+  "n": [
+   351.0,
+   7.08,
+   78.4,
+   0.63,
+   1.06,
+   0.032
+  ]
+ },
+ "coconut_milk": {
+  "en": "coconut milk",
+  "fr": "le lait de coco",
+  "where": "world",
+  "d": 1.0,
+  "tip": "World food aisle (cuisine du monde). Buy the full-fat one for cooking.",
+  "img": {
+   "f": "Cononut_milk.JPG",
+   "h": "e/eb",
+   "k": "eb284618c3"
+  },
+  "n": [
+   199.0,
+   1.94,
+   4.29,
+   19.2,
+   0.75,
+   0.068
+  ]
+ },
+ "curry": {
+  "en": "mild curry powder",
+  "fr": "le curry doux en poudre",
+  "where": "aisle",
+  "d": 0.45,
+  "tip": "« Curry de Madras » is hotter, « doux » is mild.",
+  "img": {
+   "f": "Curry_powder_in_the_spice-bazaar_in_Istanbul.jpg",
+   "h": "6/60",
+   "k": "60ed84bc92"
+  },
+  "n": [
+   301.0,
+   14.5,
+   2.63,
+   14.0,
+   53.2,
+   0.13
+  ]
+ },
+ "cumin": {
+  "en": "ground cumin",
+  "fr": "le cumin moulu",
+  "where": "aisle",
+  "d": 0.45,
+  "tip": "« Moulu » or « en poudre » means ground.",
+  "note": "The photo shows whole seeds.",
+  "img": {
+   "f": "Dried_cumin_seeds.jpg",
+   "h": "c/cb",
+   "k": "cb9d3069b1"
+  },
+  "n": [
+   427.0,
+   17.8,
+   33.7,
+   22.3,
+   10.5,
+   0.42
+  ]
+ },
+ "paprika": {
+  "en": "sweet paprika",
+  "fr": "le paprika doux",
+  "where": "aisle",
+  "d": 0.45,
+  "tip": "Swap in piment d'Espelette for a bit of French heat.",
+  "img": {
+   "f": "Pimentón_Tap_de_Cortí_(cropped).jpg",
+   "h": "8/81",
+   "k": "81486f736d",
+   "w": 320
+  },
+  "n": [
+   318.0,
+   14.1,
+   18.8,
+   12.9,
+   34.9,
+   0.17
+  ]
+ },
+ "cinnamon": {
+  "en": "ground cinnamon",
+  "fr": "la cannelle en poudre",
+  "where": "aisle",
+  "d": 0.5,
+  "tip": "Baking or spice section.",
+  "img": {
+   "f": "Cinnamomum_verum_spices.jpg",
+   "h": "d/de",
+   "k": "decff4c132"
+  },
+  "n": [
+   243.0,
+   3.99,
+   27.5,
+   1.24,
+   53.1,
+   0.025
+  ]
+ },
+ "bay": {
+  "en": "bay leaf",
+  "fr": "les feuilles de laurier",
+  "where": "aisle",
+  "pl": "bay leaves",
+  "pc": 0.3,
+  "tip": "Take them out before serving.",
+  "img": {
+   "f": "Bay_Leaves.JPG",
+   "h": "a/a8",
+   "k": "a8c35659fb"
+  },
+  "n": [
+   353.0,
+   7.61,
+   48.6,
+   8.36,
+   26.3,
+   0.058
+  ]
+ },
+ "thyme": {
+  "en": "thyme leaves",
+  "fr": "le thym",
+  "where": "market",
+  "d": 0.2,
+  "tip": "A fresh bunch is about €1 and dries well by the hob.",
+  "img": {
+   "f": "Thyme-Bundle.jpg",
+   "h": "e/ea",
+   "k": "eac6dca59d"
+  },
+  "n": [
+   107.0,
+   5.56,
+   10.5,
+   1.68,
+   14.0,
+   0.023
+  ]
+ },
+ "rosemary": {
+  "en": "rosemary leaves",
+  "fr": "le romarin",
+  "where": "market",
+  "d": 0.25,
+  "tip": "Look around, it grows in half the front gardens in Charente-Maritime.",
+  "img": {
+   "f": "RosemarySprig.jpg",
+   "h": "8/86",
+   "k": "86f1cf89e2"
+  },
+  "n": [
+   121.0,
+   3.31,
+   6.6,
+   5.86,
+   14.1,
+   0.065
+  ]
+ },
+ "puff_pastry": {
+  "en": "ready-rolled puff pastry sheet",
+  "fr": "la pâte feuilletée",
+  "where": "fridge",
+  "pl": "ready-rolled puff pastry sheets",
+  "pc": 230,
+  "tip": "Choose « pur beurre » and round (ronde).",
+  "note": "The photo shows the layers. In the shop it's a rolled-up sheet.",
+  "img": {
+   "f": "Pate_feuilletee_2.jpg",
+   "h": "9/90",
+   "k": "9083df9a65"
+  },
+  "n": [
+   370.0,
+   5.47,
+   40.0,
+   20.0,
+   3.0,
+   1.68
+  ]
+ },
+ "short_pastry": {
+  "en": "ready-rolled shortcrust pastry sheet",
+  "fr": "la pâte brisée",
+  "where": "fridge",
+  "pl": "ready-rolled shortcrust pastry sheets",
+  "pc": 230,
+  "tip": "Choose « pur beurre ». Brisée is savoury, sablée is sweet.",
+  "note": "The photo shows it baked in a dish.",
+  "img": {
+   "f": "Recette_pate_brisee_etape_8.jpg",
+   "h": "a/ae",
+   "k": "aeb9284d00"
+  },
+  "n": [
+   390.0,
+   5.93,
+   45.0,
+   20.0,
+   2.0,
+   1.69
+  ]
+ },
+ "baguette": {
+  "en": "baguette",
+  "fr": "la baguette tradition",
+  "where": "bakery",
+  "pl": "baguettes",
+  "pc": 250,
+  "tip": "Ask for « une tradition ». It costs a bit more and tastes a lot better.",
+  "img": {
+   "f": "Baguettes,_Paris,_France_-_panoramio.jpg",
+   "h": "8/86",
+   "k": "86ef7ebe14"
+  },
+  "n": [
+   279.0,
+   8.15,
+   56.7,
+   1.0,
+   3.8,
+   1.27
+  ]
+ },
+ "brioche": {
+  "en": "brioche (thick slices)",
+  "fr": "la brioche",
+  "where": "bakery",
+  "tip": "A day old is perfect here. Brioche vendéenne from up the road works well.",
+  "img": {
+   "f": "Brioche.jpg",
+   "h": "4/4a",
+   "k": "4a9db4b20a",
+   "w": 909
+  },
+  "n": [
+   420.0,
+   11.3,
+   50.7,
+   19.1,
+   0,
+   1.47
+  ]
+ },
+ "bread": {
+  "en": "white sandwich bread slice",
+  "fr": "le pain de mie",
+  "where": "aisle",
+  "pl": "white sandwich bread slices",
+  "pc": 40,
+  "tip": "Get « grandes tranches ».",
+  "img": {
+   "f": "White_bread.jpg",
+   "h": "1/1f",
+   "k": "1ff4178c2b"
+  },
+  "n": [
+   279.0,
+   7.06,
+   50.4,
+   4.37,
+   2.83,
+   1.07
+  ]
+ },
+ "onion": {
+  "en": "yellow onion",
+  "fr": "les oignons jaunes",
+  "where": "market",
+  "pl": "yellow onions",
+  "pc": 120,
+  "tip": "The oi is said « o », so it sounds like « o-nyon ».",
+  "img": {
+   "f": "Mixed_onions.jpg",
+   "h": "a/a2",
+   "k": "a27eb3c21b"
+  },
+  "n": [
+   39.0,
+   1.1,
+   6.25,
+   0.62,
+   1.7,
+   0.098
+  ]
+ },
+ "garlic": {
+  "en": "garlic",
+  "fr": "l'ail",
+  "where": "market",
+  "pc": 5,
+  "tip": "A clove is « une gousse », the whole bulb is « une tête ».",
+  "img": {
+   "f": "Opened_garlic_bulb_with_garlic_clove.jpg",
+   "h": "4/49",
+   "k": "49a0adbab7"
+  },
+  "n": [
+   109.0,
+   5.31,
+   18.6,
+   0,
+   5.8,
+   0.023
+  ]
+ },
+ "shallot": {
+  "en": "shallot",
+  "fr": "les échalotes",
+  "where": "market",
+  "pl": "shallots",
+  "pc": 25,
+  "tip": "Milder and sweeter than onion.",
+  "img": {
+   "f": "Shallots_-_sliced_and_whole.jpg",
+   "h": "2/22",
+   "k": "229d9027f0",
+   "w": 770
+  },
+  "n": [
+   61.7,
+   1.81,
+   12.2,
+   0,
+   2.6,
+   0.013
+  ]
+ },
+ "carrot": {
+  "en": "carrot",
+  "fr": "les carottes",
+  "where": "market",
+  "pl": "carrots",
+  "pc": 100,
+  "tip": "« Carottes des sables » are the sweet ones grown in sandy soil.",
+  "img": {
+   "f": "Vegetable-Carrot-Bundle-wStalks.jpg",
+   "h": "a/a2",
+   "k": "a2fbf89475"
+  },
+  "n": [
+   30.2,
+   0.78,
+   5.16,
+   0,
+   2.9,
+   0.12
+  ]
+ },
+ "celeriac": {
+  "en": "celeriac (peeled)",
+  "fr": "le céleri-rave",
+  "where": "market",
+  "tip": "The knobbly root, not the stalks (céleri branche). Buy about 30% extra to allow for peeling.",
+  "img": {
+   "f": "Céleri-rave-fendu.jpg",
+   "h": "e/ec",
+   "k": "ecac656785"
+  },
+  "n": [
+   26.3,
+   1.38,
+   3.98,
+   0,
+   4.5,
+   0.085
+  ]
+ },
+ "potimarron": {
+  "en": "red kuri squash (deseeded)",
+  "fr": "le potimarron",
+  "where": "market",
+  "tip": "You can eat the skin, so no peeling. In season from September to January or so.",
+  "img": {
+   "f": "Potimarron01.jpg",
+   "h": "e/e4",
+   "k": "e4a54e7dda",
+   "w": 800
+  },
+  "n": [
+   56.1,
+   1.4,
+   9.98,
+   0.6,
+   2.6,
+   0
+  ]
+ },
+ "potato": {
+  "en": "firm potatoes",
+  "fr": "les pommes de terre à chair ferme",
+  "where": "market",
+  "tip": "Charlotte or Amandine. From May to July buy « pommes de terre de l'île de Ré AOP ».",
+  "img": {
+   "f": "Patates.jpg",
+   "h": "a/ab",
+   "k": "ab8bfc48a0"
+  },
+  "n": [
+   80.0,
+   2.02,
+   16.2,
+   0.09,
+   2.2,
+   0
+  ]
+ },
+ "potato_fry": {
+  "en": "floury potatoes",
+  "fr": "les pommes de terre à frites",
+  "where": "market",
+  "tip": "Bintje or Agria. The bag usually says « spéciale frites ».",
+  "img": {
+   "f": "Patates.jpg",
+   "h": "a/ab",
+   "k": "ab8bfc48a0"
+  },
+  "n": [
+   80.0,
+   2.02,
+   16.2,
+   0.09,
+   2.2,
+   0
+  ]
+ },
+ "tomato": {
+  "en": "tomato",
+  "fr": "les tomates",
+  "where": "market",
+  "pl": "tomatoes",
+  "pc": 120,
+  "tip": "Best from June to September.",
+  "img": {
+   "f": "Tomato_je.jpg",
+   "h": "8/89",
+   "k": "8958fdbf94"
+  },
+  "n": [
+   17.5,
+   0.5,
+   3.42,
+   0,
+   1.0,
+   0
+  ]
+ },
+ "courgette": {
+  "en": "courgette",
+  "fr": "les courgettes",
+  "where": "market",
+  "pl": "courgettes",
+  "pc": 220,
+  "tip": "Small ones have fewer seeds and more taste.",
+  "img": {
+   "f": "Courgettes_au_marché_de_Valréas.jpg",
+   "h": "2/2e",
+   "k": "2ee8713ef3",
+   "w": 988
+  },
+  "n": [
+   16.7,
+   1.21,
+   1.75,
+   0.32,
+   1.0,
+   0.02
+  ]
+ },
+ "aubergine": {
+  "en": "aubergine",
+  "fr": "les aubergines",
+  "where": "market",
+  "pl": "aubergines",
+  "pc": 300,
+  "tip": "Should feel heavy, with tight shiny skin.",
+  "img": {
+   "f": "Solanum_melongena_24_08_2012_(1).JPG",
+   "h": "7/76",
+   "k": "76d6d079b6"
+  },
+  "n": [
+   22.9,
+   0.98,
+   2.7,
+   0.18,
+   3.0,
+   0.005
+  ]
+ },
+ "red_pepper": {
+  "en": "red pepper",
+  "fr": "les poivrons rouges",
+  "where": "market",
+  "pl": "red peppers",
+  "pc": 160,
+  "tip": "« Poivron » is the vegetable, « poivre » is the spice.",
+  "img": {
+   "f": "Green-Yellow-Red-Pepper-2009.jpg",
+   "h": "8/85",
+   "k": "858b9c34d3"
+  },
+  "n": [
+   33.6,
+   1.06,
+   5.98,
+   0,
+   3.2,
+   0
+  ]
+ },
+ "mushrooms": {
+  "en": "button mushrooms",
+  "fr": "les champignons de Paris",
+  "where": "market",
+  "tip": "Wipe them with kitchen paper, don't soak them.",
+  "img": {
+   "f": "ChampignonMushroom.jpg",
+   "h": "0/01",
+   "k": "01f1ea39e4",
+   "w": 800
+  },
+  "n": [
+   21.0,
+   2.11,
+   1.83,
+   0.36,
+   1.0,
+   0.098
+  ]
+ },
+ "green_beans": {
+  "en": "fine green beans",
+  "fr": "les haricots verts",
+  "where": "market",
+  "tip": "Out of season the frozen ones (surgelés) are really good.",
+  "img": {
+   "f": "Heaps_of_beans.jpg",
+   "h": "a/a0",
+   "k": "a06652a7a6"
+  },
+  "n": [
+   31.9,
+   1.83,
+   4.14,
+   0.22,
+   2.7,
+   0.015
+  ]
+ },
+ "salad": {
+  "en": "lamb's lettuce or mixed leaves",
+  "fr": "la mâche ou le mesclun",
+  "where": "market",
+  "tip": "Mâche is the winter one, mostly grown near Nantes.",
+  "img": {
+   "f": "Ackersalat02.jpg",
+   "h": "b/b3",
+   "k": "b3a19ed86f"
+  },
+  "n": [
+   15.0,
+   2.0,
+   0.5,
+   0,
+   2.3,
+   0
+  ]
+ },
+ "parsley": {
+  "en": "flat-leaf parsley (chopped)",
+  "fr": "le persil plat",
+  "where": "market",
+  "d": 0.25,
+  "tip": "« Plat » is flat, « frisé » is curly. Flat has more flavour.",
+  "img": {
+   "f": "Parsley_Leaves_(92974).jpg",
+   "h": "7/74",
+   "k": "744c3c6862"
+  },
+  "n": [
+   42.5,
+   2.97,
+   4.1,
+   0.63,
+   4.3,
+   0.59
+  ]
+ },
+ "chives": {
+  "en": "chives (chopped)",
+  "fr": "la ciboulette",
+  "where": "market",
+  "d": 0.25,
+  "tip": "Snip them with scissors.",
+  "img": {
+   "f": "Chives1.jpg",
+   "h": "d/df",
+   "k": "dff03cd159"
+  },
+  "n": [
+   42.5,
+   2.97,
+   4.1,
+   0.63,
+   4.3,
+   0.59
+  ]
+ },
+ "coriander": {
+  "en": "fresh coriander (chopped)",
+  "fr": "la coriandre fraîche",
+  "where": "market",
+  "d": 0.25,
+  "tip": "Can look a lot like parsley. Rub a leaf and smell it.",
+  "img": {
+   "f": "Bunches_of_coriander_leaves.jpg",
+   "h": "b/b7",
+   "k": "b7298ef88d"
+  },
+  "n": [
+   22.3,
+   2.13,
+   0.87,
+   0.52,
+   2.8,
+   0.12
+  ]
+ },
+ "ginger": {
+  "en": "fresh ginger (grated)",
+  "fr": "le gingembre frais",
+  "where": "market",
+  "d": 0.9,
+  "tip": "Freeze the root and grate it straight from frozen.",
+  "img": {
+   "f": "Ginger_Root_(179871501).jpeg",
+   "h": "d/dd",
+   "k": "dd2a6ab13e"
+  },
+  "n": [
+   33.3,
+   1.1,
+   3.4,
+   1.1,
+   2.7,
+   0.016
+  ]
+ },
+ "lemon_juice": {
+  "en": "lemon juice",
+  "fr": "le jus de citron",
+  "where": "market",
+  "d": 1.03,
+  "tip": "One lemon gives about 40 ml of juice.",
+  "img": {
+   "f": "Lemon_-_whole_and_split.jpg",
+   "h": "f/f7",
+   "k": "f7a84ffcae"
+  },
+  "n": [
+   28.6,
+   0.35,
+   2.52,
+   0.24,
+   0.3,
+   0.0065
+  ]
+ },
+ "lemon": {
+  "en": "lemon",
+  "fr": "le citron",
+  "where": "market",
+  "pl": "lemons",
+  "pc": 100,
+  "tip": "« Non traité » means unwaxed, so the skin is fine to use.",
+  "img": {
+   "f": "Lemon_-_whole_and_split.jpg",
+   "h": "f/f7",
+   "k": "f7a84ffcae"
+  },
+  "ed": 0,
+  "n": [
+   24.3,
+   0.25,
+   1.56,
+   0,
+   0,
+   0
+  ]
+ },
+ "apple": {
+  "en": "apple",
+  "fr": "les pommes",
+  "where": "market",
+  "pl": "apples",
+  "pc": 160,
+  "tip": "Golden or Reine des Reinettes hold their shape. Avoid McIntosh types, they turn to mush.",
+  "img": {
+   "f": "Pink_lady_and_cross_section.jpg",
+   "h": "a/a6",
+   "k": "a607354f2c"
+  },
+  "n": [
+   54.0,
+   0.25,
+   11.6,
+   0.25,
+   1.4,
+   0.0037
+  ]
+ },
+ "cherries": {
+  "en": "pitted cherries",
+  "fr": "les cerises dénoyautées",
+  "where": "freezer",
+  "tip": "Frozen (surgelées) work all year. Fresh ones are around from May to July.",
+  "img": {
+   "f": "Cherry_season_(48216568227).jpg",
+   "h": "f/f6",
+   "k": "f6765fc200"
+  },
+  "n": [
+   53.7,
+   0.81,
+   13.0,
+   0,
+   1.6,
+   0
+  ]
+ },
+ "chicken_whole": {
+  "en": "whole free-range chicken",
+  "fr": "le poulet fermier entier",
+  "where": "butcher",
+  "tip": "« Label Rouge » is a good sign. Ask for it « prêt à cuire », ready to cook.",
+  "note": "The photo shows chicken pieces.",
+  "img": {
+   "f": "Raw_chicken_thighs.jpg",
+   "h": "4/4e",
+   "k": "4e2e2aa04d"
+  },
+  "ed": 0.65,
+  "n": [
+   173.0,
+   21.5,
+   0.3,
+   9.54,
+   0.0,
+   0.15
+  ]
+ },
+ "chicken_thigh": {
+  "en": "boneless chicken thighs",
+  "fr": "les hauts de cuisse de poulet désossés",
+  "where": "butcher",
+  "tip": "« Désossés, sans peau » is boneless and skinless. Breast is « filet » or « blanc ».",
+  "img": {
+   "f": "Raw_chicken_thighs.jpg",
+   "h": "4/4e",
+   "k": "4e2e2aa04d"
+  },
+  "n": [
+   116.0,
+   19.7,
+   0.0,
+   4.12,
+   0.0,
+   0.24
+  ]
+ },
+ "beef_stew": {
+  "en": "stewing beef in cubes",
+  "fr": "le bœuf à bourguignon",
+  "where": "butcher",
+  "tip": "Ask for « du paleron et de la joue pour un bourguignon, en cubes ».",
+  "note": "The photo shows a steak. This is sold in big cubes.",
+  "img": {
+   "f": "Raw_steak.jpg",
+   "h": "1/14",
+   "k": "14c9acabf2"
+  },
+  "n": [
+   130.0,
+   21.4,
+   0.0,
+   4.97,
+   0.0,
+   0.18
+  ]
+ },
+ "steak": {
+  "en": "rump steak",
+  "fr": "le rumsteck",
+  "where": "butcher",
+  "tip": "Entrecôte (ribeye) is the treat version. Bavette is the bistro one.",
+  "img": {
+   "f": "Raw_steak.jpg",
+   "h": "1/14",
+   "k": "14c9acabf2"
+  },
+  "n": [
+   152.0,
+   22.3,
+   0.6,
+   6.74,
+   0.0,
+   0.082
+  ]
+ },
+ "lardons": {
+  "en": "smoked bacon lardons",
+  "fr": "les lardons fumés",
+  "where": "fridge",
+  "tip": "Sold in little packs, usually 2 × 100 g.",
+  "img": {
+   "f": "Lardons.jpg",
+   "h": "4/43",
+   "k": "431633cac7"
+  },
+  "n": [
+   272.0,
+   16.7,
+   0.35,
+   22.6,
+   0.34,
+   2.63
+  ]
+ },
+ "ham": {
+  "en": "cooked ham (sliced)",
+  "fr": "le jambon blanc",
+  "where": "fridge",
+  "tip": "« Supérieur » is the best grade. A slice is about 45 g.",
+  "img": {
+   "f": "Sliced_cooked_ham.jpg",
+   "h": "3/3e",
+   "k": "3efe6c217f"
+  },
+  "n": [
+   113.0,
+   21.0,
+   0.76,
+   2.83,
+   0,
+   1.87
+  ]
+ },
+ "sausage": {
+  "en": "Toulouse sausage",
+  "fr": "la saucisse de Toulouse",
+  "where": "butcher",
+  "pl": "Toulouse sausages",
+  "pc": 125,
+  "tip": "Coarse pork with a bit of garlic. Any fresh pork sausage works.",
+  "img": {
+   "f": "Saucisse_de_Toulouse.jpg",
+   "h": "2/24",
+   "k": "24c54d5934"
+  },
+  "n": [
+   321.0,
+   13.3,
+   0.64,
+   29.5,
+   0.0,
+   1.89
+  ]
+ },
+ "salmon": {
+  "en": "salmon fillet (skin on)",
+  "fr": "le pavé de saumon",
+  "where": "fish",
+  "tip": "« Pavé » is a thick portion, about 150 g each.",
+  "img": {
+   "f": "Salmon2.jpg",
+   "h": "9/98",
+   "k": "98050b2dee"
+  },
+  "n": [
+   193.0,
+   20.5,
+   0,
+   12.4,
+   0,
+   0.16
+  ]
+ },
+ "mussels": {
+  "en": "mussels in their shells",
+  "fr": "les moules de bouchot",
+  "where": "fish",
+  "tip": "The ones from Charron, just north of La Rochelle, are the local stars. Best from July to January or so.",
+  "img": {
+   "f": "Miesmuscheln-2.jpg",
+   "h": "a/a9",
+   "k": "a93c104b4b"
+  },
+  "ed": 0.3,
+  "n": [
+   71.8,
+   11.2,
+   2.69,
+   1.82,
+   0.0,
+   0.85
+  ]
+ },
+ "prawns": {
+  "en": "raw peeled prawns",
+  "fr": "les crevettes crues décortiquées",
+  "where": "fish",
+  "tip": "Grey means raw, pink means already cooked. Frozen is fine, thaw them first.",
+  "note": "The photo shows them with the shell on.",
+  "img": {
+   "f": "Raw_Shrimp_on_Plate_1_2017-01-22.jpg",
+   "h": "d/d7",
+   "k": "d7c17ad34f"
+  },
+  "n": [
+   105.0,
+   23.4,
+   0.74,
+   0.9,
+   0,
+   0.6
+  ]
+ },
+ "magret": {
+  "en": "duck breast",
+  "fr": "le magret de canard",
+  "where": "butcher",
+  "pl": "duck breasts",
+  "pc": 380,
+  "tip": "One is enough for two people. In every supermarket, next to the chicken.",
+  "note": "The photo shows it cooked and sliced.",
+  "img": {
+   "f": "Magret.jpg",
+   "h": "2/24",
+   "k": "24d7566c29"
+  },
+  "n": [
+   337.0,
+   17.9,
+   0.1,
+   29.4,
+   0.0,
+   0.21
+  ]
+ },
+ "tahini": {
+  "en": "tahini",
+  "fr": "la purée de sésame (tahin)",
+  "where": "world",
+  "d": 1.0,
+  "tip": "World food aisle or the organic section. Stir the oil back in first.",
+  "img": {
+   "f": "Tahini_with_oil.JPG",
+   "h": "5/50",
+   "k": "502de0583e"
+  },
+  "n": [
+   631.0,
+   17.7,
+   13.8,
+   53.4,
+   7.0,
+   0.19
+  ]
+ }
+}
